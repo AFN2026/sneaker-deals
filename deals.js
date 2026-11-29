@@ -1,21 +1,120 @@
 window.DEALS = [
   {
-    "title": "AIR FORCE 1 07 Trainers white & black",
-    "price": "£66",
-    "link": "https://www.hotukdeals.com/deals/air-force-1-07-trainers-white-black-5051320",
-    "date": "2026-11-29 02:30",
+    "title": "adidas Rapid Court Low Kid's Shoes - Size 3-6.5 - Free Delivery for Members",
+    "price": "£19.50",
+    "link": "https://www.hotukdeals.com/deals/rapid-court-low-shoes-kids-5051668",
+    "date": "2026-11-29 13:56",
     "source": "HotUKDeals",
     "currency": "GBP",
-    "keyword": "trainers"
+    "keyword": "adidas"
   },
   {
-    "title": "adidas Men's All Day Training Socks 3 Pairs - LARGE $6.86",
-    "price": "$6.86",
-    "link": "https://slickdeals.net/f/20430576-adidas-men-s-all-day-training-socks-3-pairs-large-6-86?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "date": "2026-11-28 23:58",
-    "source": "Slickdeals",
+    "title": "adidas Essentials Packable Insulated Jacket - Olive, Size Small, Medium & XXL",
+    "price": "£33.80",
+    "link": "https://www.hotukdeals.com/deals/adidas-essentials-packable-insulated-jacket-5051666",
+    "date": "2026-11-29 13:54",
+    "source": "HotUKDeals",
+    "currency": "GBP",
+    "keyword": "adidas"
+  },
+  {
+    "title": "adidas Cyber Monday Deals: Up to 60% off + extra 40% off + free shipping",
+    "price": "$39,",
+    "link": "https://www.dealnews.com/adidas-Cyber-Monday-Deals-Up-to-60-off-extra-40-off-free-shipping/22446835.html?iref=rss-c280",
+    "date": "2026-11-29 13:45",
+    "source": "DealNews",
     "currency": "USD",
     "keyword": "adidas"
+  },
+  {
+    "title": "adidas Terrex Anylander Hiking Shoes (10.5 only) for $36 + free shipping",
+    "price": "$36",
+    "link": "https://www.dealnews.com/adidas-Terrex-Anylander-Hiking-Shoes-10-5-only-for-36-free-shipping/22446818.html?iref=rss-c280",
+    "date": "2026-11-29 13:14",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "adidas"
+  },
+  {
+    "title": "adidas Men's Galaxy 7 Running Shoes for $20 + free shipping",
+    "price": "$20",
+    "link": "https://www.dealnews.com/adidas-Mens-Galaxy-7-Running-Shoes-for-20-free-shipping/22446817.html?iref=rss-c280",
+    "date": "2026-11-29 13:07",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "adidas"
+  },
+  {
+    "title": "adidas Outlet at eBay: Up to 50% off + extra 50% off + shipping varies",
+    "price": "$1,000.",
+    "link": "https://www.dealnews.com/adidas-Outlet-at-eBay-Up-to-50-off-extra-50-off-shipping-varies/22446816.html?iref=rss-c280",
+    "date": "2026-11-29 13:05",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "adidas"
+  },
+  {
+    "title": "adidas Men's Purechill Slides for $16.50 + free shipping",
+    "price": "$16.50",
+    "link": "https://www.dealnews.com/adidas-Mens-Purechill-Slides-for-16-50-free-shipping/22446810.html?iref=rss-c280",
+    "date": "2026-11-29 13:01",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "adidas"
+  },
+  {
+    "title": "adidas Men's Runfalcon 5 Wide Running Shoes for $20 + free shipping",
+    "price": "$20",
+    "link": "https://www.dealnews.com/adidas-Mens-Runfalcon-5-Wide-Running-Shoes-for-20-free-shipping/22446796.html?iref=rss-c280",
+    "date": "2026-11-29 12:58",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "adidas"
+  },
+  {
+    "title": "adidas Men's Cyber Monday Shoe Deals for From $12, sneakers from $20 + free shipping",
+    "price": "$12,",
+    "link": "https://www.dealnews.com/adidas-Mens-Cyber-Monday-Shoe-Deals-for-From-12-sneakers-from-20-free-shipping/22446795.html?iref=rss-c280",
+    "date": "2026-11-29 12:56",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "adidas"
+  },
+  {
+    "title": "adidas Cyber Monday Deals: Up to 60% off + extra 40% off + free shipping",
+    "price": "$39,",
+    "link": "https://www.dealnews.com/adidas-Cyber-Monday-Deals-Up-to-60-off-extra-40-off-free-shipping/22446794.html?iref=rss-c280",
+    "date": "2026-11-29 12:51",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "adidas"
+  },
+  {
+    "title": "Woot Footwear Frenzy Sale: Up to 79% off + free shipping w/ Prime",
+    "price": "$15.",
+    "link": "https://www.dealnews.com/Woot-Footwear-Frenzy-Sale-Up-to-79-off-free-shipping-w-Prime/22446701.html?iref=rss-c280",
+    "date": "2026-11-29 11:16",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "reebok"
+  },
+  {
+    "title": "Nike Cyber Monday Sale 2026: Extra 25% off + free shipping w/ $50",
+    "price": "$50",
+    "link": "https://www.dealnews.com/Nike-Cyber-Monday-Sale-2026-Extra-25-off-free-shipping-w-50/22446618.html?iref=rss-c280",
+    "date": "2026-11-29 09:06",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "nike"
+  },
+  {
+    "title": "Lee Men's Mateo Retro Court Sneakers for $18 + free shipping w/ Prime",
+    "price": "$18",
+    "link": "https://www.dealnews.com/Lee-Mens-Mateo-Retro-Court-Sneakers-for-18-free-shipping-w-Prime/22446530.html?iref=rss-c280",
+    "date": "2026-11-29 08:02",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "sneakers"
   },
   {
     "title": "Nike SB Janoski+ Slip Skate Shoes for $40 + free shipping",
@@ -72,15 +171,6 @@ window.DEALS = [
     "keyword": "adidas"
   },
   {
-    "title": "Nike MC Trainer 4 Men's Training Shoes for $42 + free shipping",
-    "price": "$42",
-    "link": "https://www.dealnews.com/Nike-MC-Trainer-4-Mens-Training-Shoes-for-42-free-shipping/22443502.html?iref=rss-c280",
-    "date": "2026-11-28 14:40",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
     "title": "Nike Black Friday Sale: Extra 25% off + free shipping w/ $50",
     "price": "$50",
     "link": "https://www.dealnews.com/Nike-Black-Friday-Sale-Extra-25-off-free-shipping-w-50/22427878.html?iref=rss-c280",
@@ -97,14 +187,5 @@ window.DEALS = [
     "source": "DealNews",
     "currency": "USD",
     "keyword": "sneakers"
-  },
-  {
-    "title": "adidas Black Friday Sale: Up to 60% off + free shipping",
-    "price": "",
-    "link": "https://www.dealnews.com/adidas-Black-Friday-Sale-Up-to-60-off-free-shipping/22414577.html?iref=rss-c280",
-    "date": "2026-11-20 09:04",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "adidas"
   }
 ];
