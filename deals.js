@@ -1,5 +1,14 @@
 window.DEALS = [
   {
+    "title": "Liverpool FC 26/27 Home Jersey / Third Jersey (Size: XS-4XL) - £40.20 - W/Gift Card - Free Delivery for Members (Discount at Checkout)",
+    "price": "£40.20",
+    "link": "https://www.hotukdeals.com/deals/liverpool-fc-2627-home-jersey-third-jersey-size-xs-4xl-ps4020-wgift-card-free-delivery-for-members-discount-at-checkout-5052107",
+    "date": "2026-11-30 05:07",
+    "source": "HotUKDeals",
+    "currency": "GBP",
+    "keyword": "adidas"
+  },
+  {
     "title": "Nike Men's or Women's SB Zoom Tennis Classic Skate Shoes for $42 + free shipping w/ $50",
     "price": "$42",
     "link": "https://www.dealnews.com/Nike-Mens-or-Womens-SB-Zoom-Tennis-Classic-Skate-Shoes-for-42-free-shipping-w-50/22447578.html?iref=rss-c280",
@@ -7,15 +16,6 @@ window.DEALS = [
     "source": "DealNews",
     "currency": "USD",
     "keyword": "nike"
-  },
-  {
-    "title": "On Cloudboom Max Running Trainers white - with code - C&C £5",
-    "price": "£5",
-    "link": "https://www.hotukdeals.com/deals/on-cloudboom-max-running-trainers-white-with-code-cc-ps5-5051950",
-    "date": "2026-11-29 22:20",
-    "source": "HotUKDeals",
-    "currency": "GBP",
-    "keyword": "trainers"
   },
   {
     "title": "Nike Men's or Women's Jordan Flight Court Shoes for $47 + free shipping w/ $50",
@@ -54,24 +54,6 @@ window.DEALS = [
     "keyword": "nike"
   },
   {
-    "title": "Nike Women's Free Metcon 7 Training Shoes (Off White/Cucumber) $50.98 + Free Shipping",
-    "price": "$50.98",
-    "link": "https://slickdeals.net/f/20436765-nike-women-s-free-metcon-7-training-shoes-off-white-cucumber-50-98-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "date": "2026-11-29 21:52",
-    "source": "Slickdeals",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Big Kids' Cosmic Runner SE Shoes (2 Colors) $22.48 + Free Shipping on $50+",
-    "price": "$22.48",
-    "link": "https://slickdeals.net/f/20436732-nike-big-kids-cosmic-runner-se-shoes-2-colors-22-48-free-shipping-on-50?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "date": "2026-11-29 21:46",
-    "source": "Slickdeals",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
     "title": "Nike Men's or Women's C1TY \"Street\" Shoes for $47 + free shipping",
     "price": "$47",
     "link": "https://www.dealnews.com/Nike-Mens-or-Womens-C1-TY-Street-Shoes-for-47-free-shipping/22447518.html?iref=rss-c280",
@@ -79,24 +61,6 @@ window.DEALS = [
     "source": "DealNews",
     "currency": "USD",
     "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's Free Run 5.0 Road Running Shoes (Anthracite/Medium Ash/Kumquat/Blackened Blue) $39.73 + Free Shipping on $50+",
-    "price": "$39.73",
-    "link": "https://slickdeals.net/f/20436615-nike-men-s-free-run-5-0-road-running-shoes-anthracite-medium-ash-kumquat-blackened-blue-39-73-free-shipping-on-50?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "date": "2026-11-29 21:21",
-    "source": "Slickdeals",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "adidas Unisex Lightshift Slides (Frozen Purple / Chalk White / Grey) $13.2",
-    "price": "$13.2",
-    "link": "https://slickdeals.net/f/20436201-adidas-unisex-lightshift-slides-frozen-purple-chalk-white-grey-13-2?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "date": "2026-11-29 20:10",
-    "source": "Slickdeals",
-    "currency": "USD",
-    "keyword": "adidas"
   },
   {
     "title": "Nike Men's Air Force 1 '07 LV8 Shoes for $62 + free shipping",
