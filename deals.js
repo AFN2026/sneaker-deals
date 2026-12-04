@@ -1,156 +1,93 @@
 window.DEALS = [
   {
-    "title": "Nike Men's Cyber Monday Shoe Deals for From $13, sneakers from $32 + free shipping w/ $50",
-    "price": "$13,",
-    "link": "https://www.dealnews.com/Nike-Mens-Cyber-Monday-Shoe-Deals-for-From-13-sneakers-from-32-free-shipping-w-50/22446963.html?iref=rss-c280",
-    "date": "2026-12-03 09:24",
-    "source": "DealNews",
+    "title": "Men's Adidas Terrex Eastrail 3id Cp Waterproof Hiking Shoes (Green) UK 7",
+    "price": "£38.99",
+    "link": "https://www.hotukdeals.com/deals/mens-adidas-terrex-eastrail-3id-cp-waterproof-hiking-shoes-green-uk-7-5056060",
+    "date": "2026-12-04 09:08",
+    "source": "HotUKDeals",
+    "currency": "GBP",
+    "keyword": "adidas"
+  },
+  {
+    "title": "Comme des Garcons PLAY x Converse Large Heart Chuck Taylor 70 All Star High Women's Trainers - Blue - Size 3-6",
+    "price": "£28",
+    "link": "https://www.hotukdeals.com/deals/comme-des-garcons-play-large-heart-chuck-taylor-70-all-star-high-blue-5056040",
+    "date": "2026-12-04 08:39",
+    "source": "HotUKDeals",
+    "currency": "GBP",
+    "keyword": "converse"
+  },
+  {
+    "title": "Nike Men's Pegasus 42 GTX Road Running Shoes - Size 8-11",
+    "price": "£115",
+    "link": "https://www.hotukdeals.com/deals/mens-pegasus-42-gore-tex-5056039",
+    "date": "2026-12-04 08:36",
+    "source": "HotUKDeals",
+    "currency": "GBP",
+    "keyword": "nike"
+  },
+  {
+    "title": "Mens New Balance Core 47 Clean Up Cap - Hay/Permafrost, Black £15, Free C&C",
+    "price": "£15,",
+    "link": "https://www.hotukdeals.com/deals/mens-new-balance-core-47-clean-up-cap-haypermafrost-black-ps15-free-cc-5056035",
+    "date": "2026-12-04 08:35",
+    "source": "HotUKDeals",
+    "currency": "GBP",
+    "keyword": "new balance"
+  },
+  {
+    "title": "adidas Men's Entrada 26 Shorts, Team Navy Blue/White, Medium Tall $4.05 at Amazon",
+    "price": "$4.05",
+    "link": "https://slickdeals.net/f/20472999-adidas-men-s-entrada-26-shorts-team-navy-blue-white-medium-tall-4-05-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "date": "2026-12-04 07:12",
+    "source": "Slickdeals",
+    "currency": "USD",
+    "keyword": "adidas"
+  },
+  {
+    "title": "New Balance Kids' Rave Run V2 Hook & Loop Running Shoe, Red/Black, Size 2 Wide Infant $9.66 at Amazon",
+    "price": "$9.66",
+    "link": "https://slickdeals.net/f/20472759-new-balance-kids-rave-run-v2-hook-loop-running-shoe-red-black-size-2-wide-infant-9-66-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "date": "2026-12-04 06:34",
+    "source": "Slickdeals",
+    "currency": "USD",
+    "keyword": "new balance"
+  },
+  {
+    "title": "Nike Men's SB Zoom Janoski OG+ Skate Shoes (Cool Grey/Gum Light Brown) $39.73 + Free Shipping on $50+",
+    "price": "$39.73",
+    "link": "https://slickdeals.net/f/20472264-nike-men-s-sb-zoom-janoski-og-skate-shoes-cool-grey-gum-light-brown-39-73-free-shipping-on-50?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "date": "2026-12-04 05:44",
+    "source": "Slickdeals",
     "currency": "USD",
     "keyword": "nike"
   },
   {
-    "title": "Nike Cyber Monday Sale 2026: Extra 25% off + free shipping w/ $50",
-    "price": "$50",
-    "link": "https://www.dealnews.com/Nike-Cyber-Monday-Sale-2026-Extra-25-off-free-shipping-w-50/22446618.html?iref=rss-c280",
-    "date": "2026-12-03 09:22",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's Vomero 18 Road Running Shoes for $94 + free shipping",
-    "price": "$94",
-    "link": "https://www.dealnews.com/Nike-Mens-Vomero-18-Road-Running-Shoes-for-94-free-shipping/22459135.html?iref=rss-c280",
-    "date": "2026-12-02 18:42",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's Dunk Low Retro Shoes for $49 + free shipping w/ $50",
-    "price": "$49",
-    "link": "https://www.dealnews.com/Nike-Mens-Dunk-Low-Retro-Shoes-for-49-free-shipping-w-50/22459134.html?iref=rss-c280",
-    "date": "2026-12-02 18:34",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's Ja Twelve Time Basketball Shoes for $47 + free shipping w/ $50",
-    "price": "$47",
-    "link": "https://www.dealnews.com/Nike-Mens-Ja-Twelve-Time-Basketball-Shoes-for-47-free-shipping-w-50/22459115.html?iref=rss-c280",
-    "date": "2026-12-02 18:27",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's LeBron Witness 8 Basketball Shoes for $43 + free shipping w/ $50",
-    "price": "$43",
-    "link": "https://www.dealnews.com/Nike-Mens-Le-Bron-Witness-8-Basketball-Shoes-for-43-free-shipping-w-50/22459111.html?iref=rss-c280",
-    "date": "2026-12-02 18:20",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's Run Swift 3 Road Running Shoes for $34 + free shipping w/ $50",
-    "price": "$34",
-    "link": "https://www.dealnews.com/Nike-Mens-Run-Swift-3-Road-Running-Shoes-for-34-free-shipping-w-50/22459094.html?iref=rss-c280",
-    "date": "2026-12-02 18:12",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's MC Trainer 4 Training Shoes for $34 + free shipping w/ $50",
-    "price": "$34",
-    "link": "https://www.dealnews.com/Nike-Mens-MC-Trainer-4-Training-Shoes-for-34-free-shipping-w-50/22459093.html?iref=rss-c280",
-    "date": "2026-12-02 18:05",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's SB Heritage Vulc Skate Shoes for $31 + free shipping w/ $50",
-    "price": "$31",
-    "link": "https://www.dealnews.com/Nike-Mens-SB-Heritage-Vulc-Skate-Shoes-for-31-free-shipping-w-50/22459075.html?iref=rss-c280",
-    "date": "2026-12-02 17:56",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Bruno Marc Men's KnitFlex Breeze Casual Dress Sneakers for from $40 + free shipping",
-    "price": "$40",
-    "link": "https://www.dealnews.com/Bruno-Marc-Mens-Knit-Flex-Breeze-Casual-Dress-Sneakers-for-from-40-free-shipping/22459072.html?iref=rss-c280",
-    "date": "2026-12-02 17:52",
+    "title": "Under Armour Cyber Week Men's Sneakers Deals for From $21 + free shipping",
+    "price": "$21",
+    "link": "https://www.dealnews.com/Under-Armour-Cyber-Week-Mens-Sneakers-Deals-for-From-21-free-shipping/22462886.html?iref=rss-c280",
+    "date": "2026-12-03 20:38",
     "source": "DealNews",
     "currency": "USD",
     "keyword": "sneakers"
   },
   {
-    "title": "Nike Men's Flex Train Workout Shoes for $31 + free shipping w/ $50",
-    "price": "$31",
-    "link": "https://www.dealnews.com/Nike-Mens-Flex-Train-Workout-Shoes-for-31-free-shipping-w-50/22459071.html?iref=rss-c280",
-    "date": "2026-12-02 17:49",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's Kobe Offcourt Slides for $17 + free shipping w/ $50",
-    "price": "$17",
-    "link": "https://www.dealnews.com/Nike-Mens-Kobe-Offcourt-Slides-for-17-free-shipping-w-50/22459054.html?iref=rss-c280",
-    "date": "2026-12-02 17:38",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's Marina Slides for $13 + free shipping w/ $50",
-    "price": "$13",
-    "link": "https://www.dealnews.com/Nike-Mens-Marina-Slides-for-13-free-shipping-w-50/22459052.html?iref=rss-c280",
-    "date": "2026-12-02 17:34",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Bruno Marc Men's Dress Oxfords Casual Derby Sneakers for $35 + free shipping",
-    "price": "$35",
-    "link": "https://www.dealnews.com/Bruno-Marc-Mens-Dress-Oxfords-Casual-Derby-Sneakers-for-35-free-shipping/22459035.html?iref=rss-c280",
-    "date": "2026-12-02 17:23",
+    "title": "Under Armour Sneakers Cyber Week Deals: Extra 30% to 50% off + extra 20% off + free shipping",
+    "price": "$28",
+    "link": "https://www.dealnews.com/Under-Armour-Sneakers-Cyber-Week-Deals-Extra-30-to-50-off-extra-20-off-free-shipping/22462818.html?iref=rss-c280",
+    "date": "2026-12-03 19:49",
     "source": "DealNews",
     "currency": "USD",
     "keyword": "sneakers"
   },
   {
-    "title": "Nike Men's Zoom Vomero 5 Shoes for $85 + free shipping",
-    "price": "$85",
-    "link": "https://www.dealnews.com/Nike-Mens-Zoom-Vomero-5-Shoes-for-85-free-shipping/22459034.html?iref=rss-c280",
-    "date": "2026-12-02 17:18",
+    "title": "Timberland Men's Voyager Valley Sneakers for $70 + free shipping w/ $100",
+    "price": "$70",
+    "link": "https://www.dealnews.com/Timberland-Mens-Voyager-Valley-Sneakers-for-70-free-shipping-w-100/22462480.html?iref=rss-c280",
+    "date": "2026-12-03 15:44",
     "source": "DealNews",
     "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's Air Max 2017 Shoes for $85 + free shipping",
-    "price": "$85",
-    "link": "https://www.dealnews.com/Nike-Mens-Air-Max-2017-Shoes-for-85-free-shipping/22459007.html?iref=rss-c280",
-    "date": "2026-12-02 17:02",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Women's Air Force 1 Retro Premium Shoes for $45 + free shipping",
-    "price": "$45",
-    "link": "https://www.dealnews.com/Nike-Womens-Air-Force-1-Retro-Premium-Shoes-for-45-free-shipping/22458962.html?iref=rss-c280",
-    "date": "2026-12-02 16:20",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
+    "keyword": "sneakers"
   },
   {
     "title": "lululemon Black Friday Shoe Specials for From $39, sneakers from $79 + free shipping",
