@@ -1,12 +1,12 @@
 window.DEALS = [
   {
-    "title": "Reebok Unisex Classic Leather Sneaker - sizes 2.5 UK up to 11.5 UK (Few exceptions 4, 5, 7.5, 8, 9.5)",
-    "price": "£29",
-    "link": "https://www.hotukdeals.com/deals/reebok-unisex-classic-leather-sneaker-sizes-25-uk-up-to-115-uk-few-exceptions-4-5-75-8-95-5056495",
-    "date": "2026-12-04 19:30",
+    "title": "adidas Unisex Cushioned Sportswear Crew Socks 3 Pair Pack Socks",
+    "price": "£6.99",
+    "link": "https://www.hotukdeals.com/deals/adidas-unisex-cushioned-sportswear-crew-socks-3-pair-pack-socks-5056611",
+    "date": "2026-12-05 01:10",
     "source": "HotUKDeals",
     "currency": "GBP",
-    "keyword": "reebok"
+    "keyword": "adidas"
   },
   {
     "title": "Nike Men's Luka 77 Basketball Shoes for $43 + free shipping w/ $50",
@@ -79,24 +79,6 @@ window.DEALS = [
     "source": "DealNews",
     "currency": "USD",
     "keyword": "new balance"
-  },
-  {
-    "title": "adidas Women's Runfalcon 5 Running Shoes $24 + Free Shipping",
-    "price": "$24",
-    "link": "https://slickdeals.net/f/20472390-adidas-women-s-runfalcon-5-running-shoes-24-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "date": "2026-12-04 05:59",
-    "source": "Slickdeals",
-    "currency": "USD",
-    "keyword": "adidas"
-  },
-  {
-    "title": "Under Armour Cyber Week Men's Sneakers Deals for From $21 + free shipping",
-    "price": "$21",
-    "link": "https://www.dealnews.com/Under-Armour-Cyber-Week-Mens-Sneakers-Deals-for-From-21-free-shipping/22462886.html?iref=rss-c280",
-    "date": "2026-12-03 20:38",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "sneakers"
   },
   {
     "title": "lululemon Black Friday Shoe Specials for From $39, sneakers from $79 + free shipping",
