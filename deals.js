@@ -1,21 +1,30 @@
 window.DEALS = [
   {
-    "title": "Adidas Classic 3 Bar Logo Backpack",
-    "price": "£12.99",
-    "link": "https://www.hotukdeals.com/deals/adidas-classic-3-bar-logo-backpack-5057687",
-    "date": "2026-12-06 22:29",
+    "title": "10% off Nike",
+    "price": "",
+    "link": "https://www.hotukdeals.com/vouchers/10-off-nike-5057777",
+    "date": "2026-12-07 03:44",
     "source": "HotUKDeals",
     "currency": "GBP",
-    "keyword": "adidas"
+    "keyword": "nike"
   },
   {
-    "title": "Puma Buzz Backpack Black | Green £18",
-    "price": "£18",
-    "link": "https://www.hotukdeals.com/deals/puma-buzz-backpack-black-green-is-for-ps18-5057686",
-    "date": "2026-12-06 22:23",
-    "source": "HotUKDeals",
-    "currency": "GBP",
-    "keyword": "puma"
+    "title": "Nike Men's or Women's Free Metcon 7 Training Shoes for $56 + free shipping",
+    "price": "$56",
+    "link": "https://www.dealnews.com/Nike-Mens-or-Womens-Free-Metcon-7-Training-Shoes-for-56-free-shipping/22470276.html?iref=rss-c280",
+    "date": "2026-12-07 01:11",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "nike"
+  },
+  {
+    "title": "Nike Men's Air Max Torch 4",
+    "price": "$60",
+    "link": "https://slickdeals.net/f/20489001-nike-men-s-air-max-torch-4?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "date": "2026-12-07 00:47",
+    "source": "Slickdeals",
+    "currency": "USD",
+    "keyword": "nike"
   },
   {
     "title": "Nike Men's or Women's Air Max 95 Big Bubble Premium Shoes for $76 + free shipping",
@@ -43,15 +52,6 @@ window.DEALS = [
     "source": "DealNews",
     "currency": "USD",
     "keyword": "nike"
-  },
-  {
-    "title": "New Balance 574 Sneakers (Various Sizes) $41.97",
-    "price": "$41.97",
-    "link": "https://slickdeals.net/f/20477919-new-balance-574-sneakers-various-sizes-41-97?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "date": "2026-12-05 00:12",
-    "source": "Slickdeals",
-    "currency": "USD",
-    "keyword": "new balance"
   },
   {
     "title": "Nike Men's Luka 77 Basketball Shoes for $43 + free shipping w/ $50",
