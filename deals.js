@@ -1,38 +1,20 @@
 window.DEALS = [
   {
-    "title": "Puma Electrify NITRO 5 Running Shoes (5 Colours / Size: 6-13) - W/Code - Free Delivery via APP",
-    "price": "£37.80",
-    "link": "https://www.hotukdeals.com/deals/puma-electrify-nitro-5-running-shoes-5-colours-size-6-13-wcode-free-delivery-via-app-5058529",
-    "date": "2026-12-07 18:01",
-    "source": "HotUKDeals",
-    "currency": "GBP",
-    "keyword": "puma"
-  },
-  {
-    "title": "Now Up to 50% Off Sale Live (including Nike, Adidas, Sketchers, Crocs & More) 900 Lines + Free C&C, Free Del Over £39.99",
-    "price": "£39.99",
-    "link": "https://www.hotukdeals.com/deals/now-up-to-50-off-sale-live-including-nike-adidas-sketchers-crocs-more-900-lines-free-cc-free-del-over-ps3999-5058517",
-    "date": "2026-12-07 17:38",
-    "source": "HotUKDeals",
-    "currency": "GBP",
+    "title": "Nike React HyperSet Volleyball Shoes (White/ Gum Light Brown/ Black) $55.48 + Free Shipping on $50+",
+    "price": "$55.48",
+    "link": "https://slickdeals.net/f/20495703-nike-react-hyperset-volleyball-shoes-white-gum-light-brown-black-55-48-free-shipping-on-50?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "date": "2026-12-08 04:32",
+    "source": "Slickdeals",
+    "currency": "USD",
     "keyword": "nike"
   },
   {
-    "title": "Adidas Men's Terrex Multi 2L Full-Zip Waterproof Jacket (Sizes S - XL) - w/code",
-    "price": "£27",
-    "link": "https://www.hotukdeals.com/deals/adidas-mens-terrex-multi-2l-full-zip-waterproof-jacket-sizes-s-xl-wcode-5058515",
-    "date": "2026-12-07 17:37",
-    "source": "HotUKDeals",
-    "currency": "GBP",
-    "keyword": "adidas"
-  },
-  {
-    "title": "John Williams Legacy (Premium Version) Double Vinyl",
-    "price": "£43.99",
-    "link": "https://www.hotukdeals.com/deals/john-williams-legacy-premium-version-double-vinyl-import-5058505",
-    "date": "2026-12-07 17:24",
-    "source": "HotUKDeals",
-    "currency": "GBP",
+    "title": "Macy's Friends & Family Men's Shoe Deals: Up to 75% off after extra 30% off + free shipping w/ $39",
+    "price": "$39",
+    "link": "https://www.dealnews.com/Macys-Friends-Family-Mens-Shoe-Deals-Up-to-75-off-after-extra-30-off-free-shipping-w-39/22473146.html?iref=rss-c280",
+    "date": "2026-12-07 18:31",
+    "source": "DealNews",
+    "currency": "USD",
     "keyword": "nike"
   },
   {
@@ -52,15 +34,6 @@ window.DEALS = [
     "source": "DealNews",
     "currency": "USD",
     "keyword": "adidas"
-  },
-  {
-    "title": "Nike Men's or Women's Ava Rover Shoes (3 Colors) $57.73 + Free Shipping",
-    "price": "$57.73",
-    "link": "https://slickdeals.net/f/20492193-nike-men-s-or-women-s-ava-rover-shoes-3-colors-57-73-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "date": "2026-12-07 16:38",
-    "source": "Slickdeals",
-    "currency": "USD",
-    "keyword": "nike"
   },
   {
     "title": "Nike Men's Air Force 1 '07 Edge Shoes for $73 + free shipping",
@@ -121,42 +94,6 @@ window.DEALS = [
     "price": "$50",
     "link": "https://www.dealnews.com/Nike-Holiday-Mens-Shoes-Deals-Up-to-47-off-extra-25-off-free-shipping-w-50/22472537.html?iref=rss-c280",
     "date": "2026-12-07 10:44",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's or Women's Free Metcon 7 Training Shoes for $56 + free shipping",
-    "price": "$56",
-    "link": "https://www.dealnews.com/Nike-Mens-or-Womens-Free-Metcon-7-Training-Shoes-for-56-free-shipping/22470276.html?iref=rss-c280",
-    "date": "2026-12-07 01:11",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's or Women's Air Max 95 Big Bubble Premium Shoes for $76 + free shipping",
-    "price": "$76",
-    "link": "https://www.dealnews.com/Nike-Mens-or-Womens-Air-Max-95-Big-Bubble-Premium-Shoes-for-76-free-shipping/22470104.html?iref=rss-c280",
-    "date": "2026-12-06 20:57",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's Flex Train Workout Shoes for $31 + free shipping w/ $50",
-    "price": "$31",
-    "link": "https://www.dealnews.com/Nike-Mens-Flex-Train-Workout-Shoes-for-31-free-shipping-w-50/22470085.html?iref=rss-c280",
-    "date": "2026-12-06 20:40",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's or Women's ReactX Rejuven8 SE Slides for $28 + free shipping w/ $50",
-    "price": "$28",
-    "link": "https://www.dealnews.com/Nike-Mens-or-Womens-React-X-Rejuven8-SE-Slides-for-28-free-shipping-w-50/22470084.html?iref=rss-c280",
-    "date": "2026-12-06 20:35",
     "source": "DealNews",
     "currency": "USD",
     "keyword": "nike"
