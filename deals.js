@@ -1,5 +1,50 @@
 window.DEALS = [
   {
+    "title": "Nike Men's Gato LV8 Shoes (3 Colors) $51.73",
+    "price": "$51.73",
+    "link": "https://slickdeals.net/f/20501688-nike-men-s-gato-lv8-shoes-3-colors-51-73?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "date": "2026-12-09 02:53",
+    "source": "Slickdeals",
+    "currency": "USD",
+    "keyword": "nike"
+  },
+  {
+    "title": "Foot Locker Cyber Week Sale: Up to 60% off + free shipping",
+    "price": "$35,",
+    "link": "https://www.dealnews.com/Foot-Locker-Cyber-Week-Sale-Up-to-60-off-free-shipping/22478203.html?iref=rss-c280",
+    "date": "2026-12-09 01:59",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "nike"
+  },
+  {
+    "title": "New Balance Men's Fresh Foam Arishi v4 Shoes for $56 + free shipping",
+    "price": "$56",
+    "link": "https://www.dealnews.com/New-Balance-Mens-Fresh-Foam-Arishi-v4-Shoes-for-56-free-shipping/22478202.html?iref=rss-c280",
+    "date": "2026-12-09 01:54",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "new balance"
+  },
+  {
+    "title": "New Balance Men's MX608v5 Leather Training Shoes for $60 + free shipping",
+    "price": "$60",
+    "link": "https://www.dealnews.com/New-Balance-Mens-MX608-v5-Leather-Training-Shoes-for-60-free-shipping/22478201.html?iref=rss-c280",
+    "date": "2026-12-09 01:47",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "new balance"
+  },
+  {
+    "title": "Converse Men's or Women's SHAI 001 Lace-Up Basketball Shoes for $48 + free shipping w/ $49",
+    "price": "$48",
+    "link": "https://www.dealnews.com/Converse-Mens-or-Womens-SHAI-001-Lace-Up-Basketball-Shoes-for-48-free-shipping-w-49/22478154.html?iref=rss-c280",
+    "date": "2026-12-09 01:11",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "converse"
+  },
+  {
     "title": "adidas Men's Rod Laver Vintage Sneakers for $54 + free shipping",
     "price": "$54",
     "link": "https://www.dealnews.com/adidas-Mens-Rod-Laver-Vintage-Sneakers-for-54-free-shipping/22477955.html?iref=rss-c280",
@@ -9,55 +54,10 @@ window.DEALS = [
     "keyword": "adidas"
   },
   {
-    "title": "Converse Chuck Taylor All Star Low Shoes 3-9.5 / Malden Street Mid Shoes 3-5.5",
-    "price": "£19.99",
-    "link": "https://www.hotukdeals.com/deals/converse-chuck-taylor-all-star-low-shoes-3-95-malden-street-mid-shoes-3-55-5059641",
-    "date": "2026-12-08 21:47",
-    "source": "HotUKDeals",
-    "currency": "GBP",
-    "keyword": "converse"
-  },
-  {
     "title": "Hugo Boss Men's Kurt Leather Low-Top Sneakers for $74 + free shipping",
     "price": "$74",
     "link": "https://www.dealnews.com/Hugo-Boss-Mens-Kurt-Leather-Low-Top-Sneakers-for-74-free-shipping/22477753.html?iref=rss-c280",
     "date": "2026-12-08 19:24",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "sneakers"
-  },
-  {
-    "title": "Converse SHAI 001 Lace-Up Basketball Shoes (Berry) $48 + Free Shipping on $49+",
-    "price": "$48",
-    "link": "https://slickdeals.net/f/20499672-converse-shai-001-lace-up-basketball-shoes-berry-48-free-shipping-on-49?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "date": "2026-12-08 19:17",
-    "source": "Slickdeals",
-    "currency": "USD",
-    "keyword": "converse"
-  },
-  {
-    "title": "Cole Haan Women's Grand Crosscourt Leather Sneakers for $75 + free shipping w/ $99",
-    "price": "$75",
-    "link": "https://www.dealnews.com/Cole-Haan-Womens-Grand-Crosscourt-Leather-Sneakers-for-75-free-shipping-w-99/22477633.html?iref=rss-c280",
-    "date": "2026-12-08 17:53",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "sneakers"
-  },
-  {
-    "title": "Cole Haan Men's GrandPrø Tennis 2.0 Sneakers for $97 + free shipping w/ $99",
-    "price": "$97",
-    "link": "https://www.dealnews.com/Cole-Haan-Mens-Grand-Pr-Tennis-2-0-Sneakers-for-97-free-shipping-w-99/22477616.html?iref=rss-c280",
-    "date": "2026-12-08 17:45",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "sneakers"
-  },
-  {
-    "title": "Cole Haan Sneakers Deals: Up to 35% off + Extra 25% off + free shipping",
-    "price": "$112",
-    "link": "https://www.dealnews.com/Cole-Haan-Sneakers-Deals-Up-to-35-off-Extra-25-off-free-shipping/22477612.html?iref=rss-c280",
-    "date": "2026-12-08 17:33",
     "source": "DealNews",
     "currency": "USD",
     "keyword": "sneakers"
@@ -162,12 +162,12 @@ window.DEALS = [
     "keyword": "nike"
   },
   {
-    "title": "Adidas men's ultimashow 2.0 shoes (3 colors) - $28 + free shipping",
-    "price": "$28",
-    "link": "https://slickdeals.net/f/20471730-adidas-men-s-ultimashow-2-0-shoes-3-colors-28-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "date": "2026-12-04 03:50",
+    "title": "Nike Women's Air Jordan 3 Retro Basketball Sneaker (Obsidian/Track Red) $102.50 + Free Shipping",
+    "price": "$102.50",
+    "link": "https://slickdeals.net/f/20482689-nike-women-s-air-jordan-3-retro-basketball-sneaker-obsidian-track-red-102-50-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "date": "2026-12-05 21:26",
     "source": "Slickdeals",
     "currency": "USD",
-    "keyword": "adidas"
+    "keyword": "nike"
   }
 ];
