@@ -1,5 +1,86 @@
 window.DEALS = [
   {
+    "title": "Puma Men's Ultra 5 Play Mg Firm Ground Football Boots size 7.5 - 10.5",
+    "price": "£15",
+    "link": "https://www.hotukdeals.com/deals/puma-mens-ultra-5-play-mg-firm-ground-football-boots-5061650?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=puma-mens-ultra-5-play-mg-firm-ground-football-boots-5061650",
+    "date": "2026-12-10 21:38",
+    "source": "HotUKDeals",
+    "currency": "GBP",
+    "keyword": "puma"
+  },
+  {
+    "title": "Ivor the Engine: The Colour Series (Restored) [DVD]",
+    "price": "£8.49",
+    "link": "https://www.hotukdeals.com/deals/ivor-the-engine-the-colour-series-restored-dvd-5061639?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=ivor-the-engine-the-colour-series-restored-dvd-5061639",
+    "date": "2026-12-10 21:13",
+    "source": "HotUKDeals",
+    "currency": "GBP",
+    "keyword": "vans"
+  },
+  {
+    "title": "Up to 70% off Coats Jackets, The North face, Barbour, Berghaus & more eg mens Firetrap Gilet/ Adidas Down Puffer £33/ Tommy Jeans Puffer £99",
+    "price": "£33",
+    "link": "https://www.hotukdeals.com/deals/up-to-70-off-coats-jackets-the-north-face-barbour-berghaus-more-eg-firetrap-gilet-adidas-down-puffer-ps33-tommy-jeans-puffer-ps99-5061620?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=up-to-70-off-coats-jackets-the-north-face-barbour-berghaus-more-eg-firetrap-gilet-adidas-down-puffer-ps33-tommy-jeans-puffer-ps99-5061620",
+    "date": "2026-12-10 20:53",
+    "source": "HotUKDeals",
+    "currency": "GBP",
+    "keyword": "adidas"
+  },
+  {
+    "title": "Nike Men's Nike Solo Swoosh Fleece Shorts (Crimson/ White, Blue/ Khaki) $17 + Free Shipping",
+    "price": "$17",
+    "link": "https://slickdeals.net/f/20511573-nike-men-s-nike-solo-swoosh-fleece-shorts-crimson-white-blue-khaki-17-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "date": "2026-12-10 19:40",
+    "source": "Slickdeals",
+    "currency": "USD",
+    "keyword": "nike"
+  },
+  {
+    "title": "Avia Men's 02 Air Trainer Sneakers for $13 + free shipping w/ $35",
+    "price": "$13",
+    "link": "https://www.dealnews.com/Avia-Mens-02-Air-Trainer-Sneakers-for-13-free-shipping-w-35/22486229.html?iref=rss-c280",
+    "date": "2026-12-10 18:48",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "sneakers"
+  },
+  {
+    "title": "Nike Adult France Blue Sublimated Home T-Shirt (M-3XL) $25.97 + Free Shipping on $49+",
+    "price": "$25.97",
+    "link": "https://slickdeals.net/f/20510850-nike-adult-france-blue-sublimated-home-t-shirt-m-3xl-25-97-free-shipping-on-49?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "date": "2026-12-10 17:27",
+    "source": "Slickdeals",
+    "currency": "USD",
+    "keyword": "nike"
+  },
+  {
+    "title": "Bruno Marc Men's Dress Oxfords Casual Derby Sneakers for from $35 + free shipping",
+    "price": "$35",
+    "link": "https://www.dealnews.com/Bruno-Marc-Mens-Dress-Oxfords-Casual-Derby-Sneakers-for-from-35-free-shipping/22486016.html?iref=rss-c280",
+    "date": "2026-12-10 16:05",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "sneakers"
+  },
+  {
+    "title": "Bruno Marc Men's KnitFlex Breeze Casual Dress Sneakers for from $38 + free shipping",
+    "price": "$38",
+    "link": "https://www.dealnews.com/Bruno-Marc-Mens-Knit-Flex-Breeze-Casual-Dress-Sneakers-for-from-38-free-shipping/22485979.html?iref=rss-c280",
+    "date": "2026-12-10 15:40",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "sneakers"
+  },
+  {
+    "title": "Bruno Marc Men's Casual Dress Sneakers for $24 + free shipping w/ Prime",
+    "price": "$24",
+    "link": "https://www.dealnews.com/Bruno-Marc-Mens-Casual-Dress-Sneakers-for-24-free-shipping-w-Prime/22485978.html?iref=rss-c280",
+    "date": "2026-12-10 15:34",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "sneakers"
+  },
+  {
     "title": "Clarks Women's Cloudsteppers Solevana Style Sneakers for $28 + free shipping w/ $75",
     "price": "$28",
     "link": "https://www.dealnews.com/Clarks-Womens-Cloudsteppers-Solevana-Style-Sneakers-for-28-free-shipping-w-75/22482410.html?iref=rss-c280",
@@ -34,95 +115,5 @@ window.DEALS = [
     "source": "DealNews",
     "currency": "USD",
     "keyword": "nike"
-  },
-  {
-    "title": "Ecco Women's Gruuv Lite Textile Sneakers for $58 + free shipping",
-    "price": "$58",
-    "link": "https://www.dealnews.com/Ecco-Womens-Gruuv-Lite-Textile-Sneakers-for-58-free-shipping/22482086.html?iref=rss-c280",
-    "date": "2026-12-09 20:18",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "sneakers"
-  },
-  {
-    "title": "Ecco Men's Biom 720 Breathru Textile Sneakers for $77 + free shipping",
-    "price": "$77",
-    "link": "https://www.dealnews.com/Ecco-Mens-Biom-720-Breathru-Textile-Sneakers-for-77-free-shipping/22482066.html?iref=rss-c280",
-    "date": "2026-12-09 20:11",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "sneakers"
-  },
-  {
-    "title": "Nike Air Force 1 Shoes Deals at Nike: Up to 47% off + extra 25% off + free shipping w/ $50",
-    "price": "$50",
-    "link": "https://www.dealnews.com/Nike-Air-Force-1-Shoes-Deals-at-Nike-Up-to-47-off-extra-25-off-free-shipping-w-50/22481614.html?iref=rss-c280",
-    "date": "2026-12-09 14:37",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's LeBron TR 1 Shoes for $55 + free shipping",
-    "price": "$55",
-    "link": "https://www.dealnews.com/Nike-Mens-Le-Bron-TR-1-Shoes-for-55-free-shipping/22481612.html?iref=rss-c280",
-    "date": "2026-12-09 14:33",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's Revolution 8 Utility Shoes for $54 + free shipping",
-    "price": "$54",
-    "link": "https://www.dealnews.com/Nike-Mens-Revolution-8-Utility-Shoes-for-54-free-shipping/22481585.html?iref=rss-c280",
-    "date": "2026-12-09 14:16",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's V5 RNR Shoes for $53 + free shipping",
-    "price": "$53",
-    "link": "https://www.dealnews.com/Nike-Mens-V5-RNR-Shoes-for-53-free-shipping/22481575.html?iref=rss-c280",
-    "date": "2026-12-09 14:12",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's NikeCourt Lite 4 Shoes for $51 + free shipping",
-    "price": "$51",
-    "link": "https://www.dealnews.com/Nike-Mens-Nike-Court-Lite-4-Shoes-for-51-free-shipping/22481573.html?iref=rss-c280",
-    "date": "2026-12-09 14:09",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's C1TY Street Shoes for $47 + free shipping w/ $50",
-    "price": "$47",
-    "link": "https://www.dealnews.com/Nike-Mens-C1-TY-Street-Shoes-for-47-free-shipping-w-50/22481570.html?iref=rss-c280",
-    "date": "2026-12-09 14:06",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Foot Locker Cyber Week Sale: Up to 60% off + free shipping",
-    "price": "$35,",
-    "link": "https://www.dealnews.com/Foot-Locker-Cyber-Week-Sale-Up-to-60-off-free-shipping/22478203.html?iref=rss-c280",
-    "date": "2026-12-09 01:59",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "New Balance Men's Fresh Foam Arishi v4 Shoes for $56 + free shipping",
-    "price": "$56",
-    "link": "https://www.dealnews.com/New-Balance-Mens-Fresh-Foam-Arishi-v4-Shoes-for-56-free-shipping/22478202.html?iref=rss-c280",
-    "date": "2026-12-09 01:54",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "new balance"
   }
 ];
