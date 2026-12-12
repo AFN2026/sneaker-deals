@@ -1,5 +1,41 @@
 window.DEALS = [
   {
+    "title": "Nike Men's Killshot 2 Leather Shoes for $75 + free shipping",
+    "price": "$75",
+    "link": "https://www.dealnews.com/Nike-Mens-Killshot-2-Leather-Shoes-for-75-free-shipping/22490044.html?iref=rss-c280",
+    "date": "2026-12-11 23:14",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "nike"
+  },
+  {
+    "title": "adidas Men's Crazychaos 2000 Shoes for $32 + free shipping",
+    "price": "$32",
+    "link": "https://www.dealnews.com/adidas-Mens-Crazychaos-2000-Shoes-for-32-free-shipping/22489564.html?iref=rss-c280",
+    "date": "2026-12-11 16:18",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "adidas"
+  },
+  {
+    "title": "adidas Men's VL Court Base Shoes for $24 + free shipping",
+    "price": "$24",
+    "link": "https://www.dealnews.com/adidas-Mens-VL-Court-Base-Shoes-for-24-free-shipping/22489525.html?iref=rss-c280",
+    "date": "2026-12-11 15:07",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "adidas"
+  },
+  {
+    "title": "adidas Men's Adizero EVO SL Shoes for $60 + free shipping",
+    "price": "$60",
+    "link": "https://www.dealnews.com/adidas-Mens-Adizero-EVO-SL-Shoes-for-60-free-shipping/22489523.html?iref=rss-c280",
+    "date": "2026-12-11 14:58",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "adidas"
+  },
+  {
     "title": "Nike Men's Kobe Air Force 1 Shoes for $67 + free shipping",
     "price": "$67",
     "link": "https://www.dealnews.com/Nike-Mens-Kobe-Air-Force-1-Shoes-for-67-free-shipping/22489140.html?iref=rss-c280",
@@ -31,33 +67,6 @@ window.DEALS = [
     "price": "$38",
     "link": "https://www.dealnews.com/Bruno-Marc-Mens-Knit-Flex-Breeze-Casual-Dress-Sneakers-for-from-38-free-shipping/22485979.html?iref=rss-c280",
     "date": "2026-12-10 15:40",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "sneakers"
-  },
-  {
-    "title": "Bruno Marc Men's Casual Dress Sneakers for $24 + free shipping w/ Prime",
-    "price": "$24",
-    "link": "https://www.dealnews.com/Bruno-Marc-Mens-Casual-Dress-Sneakers-for-24-free-shipping-w-Prime/22485978.html?iref=rss-c280",
-    "date": "2026-12-10 15:34",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "sneakers"
-  },
-  {
-    "title": "Clarks Women's Cloudsteppers Solevana Style Sneakers for $28 + free shipping w/ $75",
-    "price": "$28",
-    "link": "https://www.dealnews.com/Clarks-Womens-Cloudsteppers-Solevana-Style-Sneakers-for-28-free-shipping-w-75/22482410.html?iref=rss-c280",
-    "date": "2026-12-10 01:10",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "sneakers"
-  },
-  {
-    "title": "Clarks Men's Brodin Seam Suede Sneakers for $35 + free shipping w/ $75",
-    "price": "$35",
-    "link": "https://www.dealnews.com/Clarks-Mens-Brodin-Seam-Suede-Sneakers-for-35-free-shipping-w-75/22482409.html?iref=rss-c280",
-    "date": "2026-12-10 01:03",
     "source": "DealNews",
     "currency": "USD",
     "keyword": "sneakers"
