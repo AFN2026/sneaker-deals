@@ -1,5 +1,59 @@
 [
   {
+    "title": "Dick's Sporting Goods Holiday Shoe Deals: Up to 77% off + free shipping w/ $49",
+    "price": "$49",
+    "link": "https://www.dealnews.com/Dicks-Sporting-Goods-Holiday-Shoe-Deals-Up-to-77-off-free-shipping-w-49/22493283.html?iref=rss-c280",
+    "date": "2026-12-12 15:31",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "nike"
+  },
+  {
+    "title": "Macy's One Day Men's Shoe Deals for Up to 70% off + $10 gift card w/ every $50 + free shipping w/ $39",
+    "price": "$10",
+    "link": "https://www.dealnews.com/Macys-One-Day-Mens-Shoe-Deals-for-Up-to-70-off-10-gift-card-w-every-50-free-shipping-w-39/22493134.html?iref=rss-c280",
+    "date": "2026-12-12 13:37",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "nike"
+  },
+  {
+    "title": "Nike Men's Air Max Alpha Trainer 6 Workout Shoes for $45 + free shipping",
+    "price": "$45",
+    "link": "https://www.dealnews.com/Nike-Mens-Air-Max-Alpha-Trainer-6-Workout-Shoes-for-45-free-shipping/22493031.html?iref=rss-c280",
+    "date": "2026-12-12 10:58",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "nike"
+  },
+  {
+    "title": "Nike Pegasus 1 G Golf Shoes for $67 + free shipping",
+    "price": "$67",
+    "link": "https://www.dealnews.com/Nike-Pegasus-1-G-Golf-Shoes-for-67-free-shipping/22493007.html?iref=rss-c280",
+    "date": "2026-12-12 10:26",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "nike"
+  },
+  {
+    "title": "Nike Men's Air Max 2017 Shoes for $85 + free shipping",
+    "price": "$85",
+    "link": "https://www.dealnews.com/Nike-Mens-Air-Max-2017-Shoes-for-85-free-shipping/22492938.html?iref=rss-c280",
+    "date": "2026-12-12 09:29",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "nike"
+  },
+  {
+    "title": "Nike Men's SB React Leo Skate Shoes for $49 + free shipping w/ $50",
+    "price": "$49",
+    "link": "https://www.dealnews.com/Nike-Mens-SB-React-Leo-Skate-Shoes-for-49-free-shipping-w-50/22492937.html?iref=rss-c280",
+    "date": "2026-12-12 09:26",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "nike"
+  },
+  {
     "title": "Nike Men's Killshot 2 Leather Shoes for $75 + free shipping",
     "price": "$75",
     "link": "https://www.dealnews.com/Nike-Mens-Killshot-2-Leather-Shoes-for-75-free-shipping/22490044.html?iref=rss-c280",
@@ -34,41 +88,5 @@
     "source": "DealNews",
     "currency": "USD",
     "keyword": "adidas"
-  },
-  {
-    "title": "Nike Men's Kobe Air Force 1 Shoes for $67 + free shipping",
-    "price": "$67",
-    "link": "https://www.dealnews.com/Nike-Mens-Kobe-Air-Force-1-Shoes-for-67-free-shipping/22489140.html?iref=rss-c280",
-    "date": "2026-12-11 09:25",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Avia Men's 02 Air Trainer Sneakers for $13 + free shipping w/ $35",
-    "price": "$13",
-    "link": "https://www.dealnews.com/Avia-Mens-02-Air-Trainer-Sneakers-for-13-free-shipping-w-35/22486229.html?iref=rss-c280",
-    "date": "2026-12-10 18:48",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "sneakers"
-  },
-  {
-    "title": "Bruno Marc Men's Dress Oxfords Casual Derby Sneakers for from $35 + free shipping",
-    "price": "$35",
-    "link": "https://www.dealnews.com/Bruno-Marc-Mens-Dress-Oxfords-Casual-Derby-Sneakers-for-from-35-free-shipping/22486016.html?iref=rss-c280",
-    "date": "2026-12-10 16:05",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "sneakers"
-  },
-  {
-    "title": "Bruno Marc Men's KnitFlex Breeze Casual Dress Sneakers for from $38 + free shipping",
-    "price": "$38",
-    "link": "https://www.dealnews.com/Bruno-Marc-Mens-Knit-Flex-Breeze-Casual-Dress-Sneakers-for-from-38-free-shipping/22485979.html?iref=rss-c280",
-    "date": "2026-12-10 15:40",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "sneakers"
   }
 ]
