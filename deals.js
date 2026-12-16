@@ -1,30 +1,66 @@
 window.DEALS = [
   {
-    "title": "Cat Footwear Men's Instruct Trainers, £45.16 at Amazon (was £75.99)",
-    "price": "£45.16",
-    "link": "https://www.hotukdeals.com/deals/cat-footwear-mens-instruct-trainers-ps4516-at-amazon-was-ps7599-5066220?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=cat-footwear-mens-instruct-trainers-ps4516-at-amazon-was-ps7599-5066220",
-    "date": "2026-12-16 01:50",
-    "source": "HotUKDeals",
-    "currency": "GBP",
-    "keyword": "trainers"
+    "title": "Nike & Jordan Sneaker Deals at eBay Live for $1 starts + shipping varies",
+    "price": "$1",
+    "link": "https://www.dealnews.com/Nike-Jordan-Sneaker-Deals-at-eBay-Live-for-1-starts-shipping-varies/22508653.html?iref=rss-c280",
+    "date": "2026-12-16 15:31",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "nike"
   },
   {
-    "title": "Adidas 26/27 Shirts (all sizes): Villa Away, Liverpool Away & Man United Third w/code Free C&C",
-    "price": "£45",
-    "link": "https://www.hotukdeals.com/deals/adidas-2627-shirts-all-sizes-villa-away-liverpool-away-man-united-third-wcode-free-cc-5066219?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=adidas-2627-shirts-all-sizes-villa-away-liverpool-away-man-united-third-wcode-free-cc-5066219",
-    "date": "2026-12-16 01:49",
-    "source": "HotUKDeals",
-    "currency": "GBP",
-    "keyword": "adidas"
-  },
-  {
-    "title": "adidas women Cloudfoam Pure Shoes (Core Black / Core Black / Grey Six) $20.80",
-    "price": "$20.80",
-    "link": "https://slickdeals.net/f/20539134-adidas-women-cloudfoam-pure-shoes-core-black-core-black-grey-six-20-80?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "date": "2026-12-15 23:21",
-    "source": "Slickdeals",
+    "title": "adidas Men's or Women's Purechill Slides for $15 + free shipping",
+    "price": "$15",
+    "link": "https://www.dealnews.com/adidas-Mens-or-Womens-Purechill-Slides-for-15-free-shipping/22508609.html?iref=rss-c280",
+    "date": "2026-12-16 14:52",
+    "source": "DealNews",
     "currency": "USD",
     "keyword": "adidas"
+  },
+  {
+    "title": "adidas Men's Galaxy 7 Running Shoes for $21 + free shipping",
+    "price": "$21",
+    "link": "https://www.dealnews.com/adidas-Mens-Galaxy-7-Running-Shoes-for-21-free-shipping/22508590.html?iref=rss-c280",
+    "date": "2026-12-16 14:44",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "adidas"
+  },
+  {
+    "title": "adidas Men's Shoes Holiday Gifting Deals for From $13, sneakers from $21 + free shipping",
+    "price": "$13,",
+    "link": "https://www.dealnews.com/adidas-Mens-Shoes-Holiday-Gifting-Deals-for-From-13-sneakers-from-21-free-shipping/22508544.html?iref=rss-c280",
+    "date": "2026-12-16 14:12",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "adidas"
+  },
+  {
+    "title": "adidas Holiday Shoe Deals: Up to 70% off + extra 30% off + free shipping",
+    "price": "$27",
+    "link": "https://www.dealnews.com/adidas-Holiday-Shoe-Deals-Up-to-70-off-extra-30-off-free-shipping/22508543.html?iref=rss-c280",
+    "date": "2026-12-16 14:05",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "adidas"
+  },
+  {
+    "title": "Nike Women's Pegasus 42 Running Shoes (Chalk/Tattoo-Orange) $71.37 + Free Shipping",
+    "price": "$71.37",
+    "link": "https://slickdeals.net/f/20542242-nike-women-s-pegasus-42-running-shoes-chalk-tattoo-orange-71-37-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "date": "2026-12-16 13:44",
+    "source": "Slickdeals",
+    "currency": "USD",
+    "keyword": "nike"
+  },
+  {
+    "title": "Nike Men's Air Max DN8 Shoes $79.48 + Free Shipping",
+    "price": "$79.48",
+    "link": "https://slickdeals.net/f/20539962-nike-men-s-air-max-dn8-shoes-79-48-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "date": "2026-12-16 02:37",
+    "source": "Slickdeals",
+    "currency": "USD",
+    "keyword": "nike"
   },
   {
     "title": "Nike Men's Dunk Low GORE-TEX Waterproof Shoes for $88 + free shipping",
@@ -90,15 +126,6 @@ window.DEALS = [
     "keyword": "nike"
   },
   {
-    "title": "adidas men Essential 3-Stripes French Terry Pants (Medium Grey Heather / Black) $20 at adidas via eBay",
-    "price": "$20",
-    "link": "https://slickdeals.net/f/20537148-adidas-men-essential-3-stripes-french-terry-pants-medium-grey-heather-black-20-at-adidas-via-ebay?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "date": "2026-12-15 17:04",
-    "source": "Slickdeals",
-    "currency": "USD",
-    "keyword": "adidas"
-  },
-  {
     "title": "Nike Men's Gato LV8 Shoes for $52 + free shipping",
     "price": "$52",
     "link": "https://www.dealnews.com/Nike-Mens-Gato-LV8-Shoes-for-52-free-shipping/22505269.html?iref=rss-c280",
@@ -108,48 +135,12 @@ window.DEALS = [
     "keyword": "nike"
   },
   {
-    "title": "Nike Men's Air Force 1 '07 LX Vibram Shoes for $80 + free shipping",
-    "price": "$80",
-    "link": "https://www.dealnews.com/Nike-Mens-Air-Force-1-07-LX-Vibram-Shoes-for-80-free-shipping/22505139.html?iref=rss-c280",
-    "date": "2026-12-15 14:37",
-    "source": "DealNews",
+    "title": "adidas men Galaxy 7 Running Shoes (5 Colors) from $20",
+    "price": "$20",
+    "link": "https://slickdeals.net/f/20536350-adidas-men-galaxy-7-running-shoes-5-colors-from-20?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "date": "2026-12-15 15:13",
+    "source": "Slickdeals",
     "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's Moon Shoe OG Shoes for $71 + free shipping",
-    "price": "$71",
-    "link": "https://www.dealnews.com/Nike-Mens-Moon-Shoe-OG-Shoes-for-71-free-shipping/22505124.html?iref=rss-c280",
-    "date": "2026-12-15 14:31",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "eBay Live Sneaker Deals for $1 starts + shipping varies",
-    "price": "$1",
-    "link": "https://www.dealnews.com/eBay-Live-Sneaker-Deals-for-1-starts-shipping-varies/22505123.html?iref=rss-c280",
-    "date": "2026-12-15 14:25",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Scheels Shoe Sale: Up to 56% off + free shipping w/ $25",
-    "price": "$25",
-    "link": "https://www.dealnews.com/Scheels-Shoe-Sale-Up-to-56-off-free-shipping-w-25/22501437.html?iref=rss-c280",
-    "date": "2026-12-15 00:15",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's Ava Edge Shoes for $64 + free shipping",
-    "price": "$64",
-    "link": "https://www.dealnews.com/Nike-Mens-Ava-Edge-Shoes-for-64-free-shipping/22500917.html?iref=rss-c280",
-    "date": "2026-12-14 16:48",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
+    "keyword": "adidas"
   }
 ];
