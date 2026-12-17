@@ -1,21 +1,30 @@
 window.DEALS = [
   {
-    "title": "adidas Men's Dropset Control Training Shoes (Core Black / Cloud White / Lucid Red) $31.5",
-    "price": "$31.5",
-    "link": "https://slickdeals.net/f/20546796-adidas-men-s-dropset-control-training-shoes-core-black-cloud-white-lucid-red-31-5?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "date": "2026-12-17 06:43",
-    "source": "Slickdeals",
+    "title": "adidas Terrex Anylander Rain.Rdy Hiking Shoes for $53 + free shipping",
+    "price": "$53",
+    "link": "https://www.dealnews.com/adidas-Terrex-Anylander-Rain-Rdy-Hiking-Shoes-for-53-free-shipping/22512799.html?iref=rss-c280",
+    "date": "2026-12-17 20:30",
+    "source": "DealNews",
     "currency": "USD",
     "keyword": "adidas"
   },
   {
-    "title": "Nike Women's Sprint Sister Shoes (Various Colors) $37.48 + Free Shipping on $50 +",
-    "price": "$37.48",
-    "link": "https://slickdeals.net/f/20546448-nike-women-s-sprint-sister-shoes-various-colors-37-48-free-shipping-on-50?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "date": "2026-12-17 05:26",
-    "source": "Slickdeals",
+    "title": "adidas Terrex Shoes & Clothing Deals: Up to 60% off + extra 30% off + Free shipping",
+    "price": "$105",
+    "link": "https://www.dealnews.com/adidas-Terrex-Shoes-Clothing-Deals-Up-to-60-off-extra-30-off-Free-shipping/22512798.html?iref=rss-c280",
+    "date": "2026-12-17 20:19",
+    "source": "DealNews",
     "currency": "USD",
-    "keyword": "nike"
+    "keyword": "adidas"
+  },
+  {
+    "title": "Lacoste Men's Slam Break Leather Sneakers for $78 + free shipping",
+    "price": "$78",
+    "link": "https://www.dealnews.com/Lacoste-Mens-Slam-Break-Leather-Sneakers-for-78-free-shipping/22512723.html?iref=rss-c280",
+    "date": "2026-12-17 18:59",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "sneakers"
   },
   {
     "title": "Nike & Jordan Sneaker Deals at eBay Live for $1 starts + shipping varies",
@@ -95,51 +104,6 @@ window.DEALS = [
     "link": "https://www.dealnews.com/Nike-Mens-Jordan-Triangle-Basketball-Shoes-for-59-free-shipping/22505439.html?iref=rss-c280",
     "date": "2026-12-15 18:17",
     "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's Air Max Dn Shoes for $76 + free shipping",
-    "price": "$76",
-    "link": "https://www.dealnews.com/Nike-Mens-Air-Max-Dn-Shoes-for-76-free-shipping/22505417.html?iref=rss-c280",
-    "date": "2026-12-15 18:02",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's Air Liquid Max Shoes for $99 + free shipping",
-    "price": "$99",
-    "link": "https://www.dealnews.com/Nike-Mens-Air-Liquid-Max-Shoes-for-99-free-shipping/22505381.html?iref=rss-c280",
-    "date": "2026-12-15 17:34",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's Air Max Ishod Skate Shoes for $55 + free shipping",
-    "price": "$55",
-    "link": "https://www.dealnews.com/Nike-Mens-Air-Max-Ishod-Skate-Shoes-for-55-free-shipping/22505365.html?iref=rss-c280",
-    "date": "2026-12-15 17:22",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's Gato LV8 Shoes for $52 + free shipping",
-    "price": "$52",
-    "link": "https://www.dealnews.com/Nike-Mens-Gato-LV8-Shoes-for-52-free-shipping/22505269.html?iref=rss-c280",
-    "date": "2026-12-15 16:07",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's Victory Pro 4 Golf Shoes $75.73 + Free Shipping",
-    "price": "$75.73",
-    "link": "https://slickdeals.net/f/20529861-nike-men-s-victory-pro-4-golf-shoes-75-73-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "date": "2026-12-14 14:11",
-    "source": "Slickdeals",
     "currency": "USD",
     "keyword": "nike"
   }
