@@ -1,18 +1,18 @@
 window.DEALS = [
   {
-    "title": "adidas Premise 2.0 Backpack (Desert Camo / Black) $17 + Free Shipping",
-    "price": "$17",
-    "link": "https://slickdeals.net/f/20544834-adidas-premise-2-0-backpack-desert-camo-black-17-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "date": "2026-12-16 21:12",
+    "title": "adidas Men's Dropset Control Training Shoes (Core Black / Cloud White / Lucid Red) $31.5",
+    "price": "$31.5",
+    "link": "https://slickdeals.net/f/20546796-adidas-men-s-dropset-control-training-shoes-core-black-cloud-white-lucid-red-31-5?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "date": "2026-12-17 06:43",
     "source": "Slickdeals",
     "currency": "USD",
     "keyword": "adidas"
   },
   {
-    "title": "Nike Flex Runner 4 Shoes (White/Safety Orange/Black): Baby & Toddlers' $11 or Little Kids $12  + $3 Shipping Per Item",
-    "price": "$11",
-    "link": "https://slickdeals.net/f/20544426-nike-flex-runner-4-shoes-white-safety-orange-black-baby-toddlers-11-or-little-kids-12-3-shipping-per-item?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "date": "2026-12-16 19:29",
+    "title": "Nike Women's Sprint Sister Shoes (Various Colors) $37.48 + Free Shipping on $50 +",
+    "price": "$37.48",
+    "link": "https://slickdeals.net/f/20546448-nike-women-s-sprint-sister-shoes-various-colors-37-48-free-shipping-on-50?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "date": "2026-12-17 05:26",
     "source": "Slickdeals",
     "currency": "USD",
     "keyword": "nike"
@@ -131,6 +131,15 @@ window.DEALS = [
     "link": "https://www.dealnews.com/Nike-Mens-Gato-LV8-Shoes-for-52-free-shipping/22505269.html?iref=rss-c280",
     "date": "2026-12-15 16:07",
     "source": "DealNews",
+    "currency": "USD",
+    "keyword": "nike"
+  },
+  {
+    "title": "Nike Men's Victory Pro 4 Golf Shoes $75.73 + Free Shipping",
+    "price": "$75.73",
+    "link": "https://slickdeals.net/f/20529861-nike-men-s-victory-pro-4-golf-shoes-75-73-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "date": "2026-12-14 14:11",
+    "source": "Slickdeals",
     "currency": "USD",
     "keyword": "nike"
   }
