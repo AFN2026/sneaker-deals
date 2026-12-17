@@ -1,21 +1,21 @@
 window.DEALS = [
   {
-    "title": "adidas Runfalcon 6 Cloudfoam Running Shoes - 6, 8, 9.5 , 11Uk",
-    "price": "£25.50",
-    "link": "https://www.hotukdeals.com/deals/adidas-runfalcon-6-cloudfoam-running-shoes-6-8-95-11uk-5067057?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=adidas-runfalcon-6-cloudfoam-running-shoes-6-8-95-11uk-5067057",
-    "date": "2026-12-16 22:35",
-    "source": "HotUKDeals",
-    "currency": "GBP",
-    "keyword": "adidas"
-  },
-  {
-    "title": "9\" adidas Men's Workout Essentials Base 3-Stripes Pique Shorts (Various Colors) $12.80 + Free Shipping",
-    "price": "$12.80",
-    "link": "https://slickdeals.net/f/20543268-9-adidas-men-s-workout-essentials-base-3-stripes-pique-shorts-various-colors-12-80-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "date": "2026-12-16 16:23",
+    "title": "adidas Premise 2.0 Backpack (Desert Camo / Black) $17 + Free Shipping",
+    "price": "$17",
+    "link": "https://slickdeals.net/f/20544834-adidas-premise-2-0-backpack-desert-camo-black-17-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "date": "2026-12-16 21:12",
     "source": "Slickdeals",
     "currency": "USD",
     "keyword": "adidas"
+  },
+  {
+    "title": "Nike Flex Runner 4 Shoes (White/Safety Orange/Black): Baby & Toddlers' $11 or Little Kids $12  + $3 Shipping Per Item",
+    "price": "$11",
+    "link": "https://slickdeals.net/f/20544426-nike-flex-runner-4-shoes-white-safety-orange-black-baby-toddlers-11-or-little-kids-12-3-shipping-per-item?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "date": "2026-12-16 19:29",
+    "source": "Slickdeals",
+    "currency": "USD",
+    "keyword": "nike"
   },
   {
     "title": "Nike & Jordan Sneaker Deals at eBay Live for $1 starts + shipping varies",
