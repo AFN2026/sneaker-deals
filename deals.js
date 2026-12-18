@@ -1,21 +1,39 @@
 window.DEALS = [
   {
-    "title": "Car Dehumidifier Bags [4x 1kg £11.89] / [2x 1kg £7.64]",
-    "price": "£11.89",
-    "link": "https://www.hotukdeals.com/deals/car-dehumidifier-bags-4x-1kg-ps1189-2x-1kg-ps764-5068180?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=car-dehumidifier-bags-4x-1kg-ps1189-2x-1kg-ps764-5068180",
-    "date": "2026-12-18 01:51",
+    "title": "Skechers Vortex Glide-Step Mens & Womens Trainers + Free Delivery Using Code",
+    "price": "£34.99",
+    "link": "https://www.hotukdeals.com/deals/skechers-vortex-glide-step-mens-womens-trainers-free-delivery-using-code-5068477?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=skechers-vortex-glide-step-mens-womens-trainers-free-delivery-using-code-5068477",
+    "date": "2026-12-18 11:36",
     "source": "HotUKDeals",
     "currency": "GBP",
-    "keyword": "vans"
+    "keyword": "trainers"
   },
   {
-    "title": "Nike Men's Air Monarch IV Training Shoes (Various Sizes) $36.00",
-    "price": "$36.00",
-    "link": "https://slickdeals.net/f/20550306-nike-men-s-air-monarch-iv-training-shoes-various-sizes-36-00?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "date": "2026-12-17 20:37",
+    "title": "adidas Unisex Soccer Ball Boonie (2 Colors) $9.1",
+    "price": "$9.1",
+    "link": "https://slickdeals.net/f/20552913-adidas-unisex-soccer-ball-boonie-2-colors-9-1?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "date": "2026-12-18 08:32",
     "source": "Slickdeals",
     "currency": "USD",
-    "keyword": "nike"
+    "keyword": "adidas"
+  },
+  {
+    "title": "adidas Men's Adilette Comfort Mercedes AMG Petronas F1 Team Slides (Blue Bird / Cloud White / Blue Bird) $15.4",
+    "price": "$15.4",
+    "link": "https://slickdeals.net/f/20552814-adidas-men-s-adilette-comfort-mercedes-amg-petronas-f1-team-slides-blue-bird-cloud-white-blue-bird-15-4?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "date": "2026-12-18 08:09",
+    "source": "Slickdeals",
+    "currency": "USD",
+    "keyword": "adidas"
+  },
+  {
+    "title": "adidas Men's ADISTAR MLD Shoes (Grey Three / Grey / Grey Two) $36.40",
+    "price": "$36.40",
+    "link": "https://slickdeals.net/f/20552688-adidas-men-s-adistar-mld-shoes-grey-three-grey-grey-two-36-40?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "date": "2026-12-18 07:17",
+    "source": "Slickdeals",
+    "currency": "USD",
+    "keyword": "adidas"
   },
   {
     "title": "adidas Terrex Anylander Rain.Rdy Hiking Shoes for $53 + free shipping",
@@ -90,6 +108,15 @@ window.DEALS = [
     "keyword": "adidas"
   },
   {
+    "title": "adidas women SUPERSTAR II Shoes (2 Colors) from $28 at adidas via eBay",
+    "price": "$28",
+    "link": "https://slickdeals.net/f/20539215-adidas-women-superstar-ii-shoes-2-colors-from-28-at-adidas-via-ebay?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "date": "2026-12-15 23:40",
+    "source": "Slickdeals",
+    "currency": "USD",
+    "keyword": "adidas"
+  },
+  {
     "title": "Nike Men's Dunk Low GORE-TEX Waterproof Shoes for $88 + free shipping",
     "price": "$88",
     "link": "https://www.dealnews.com/Nike-Mens-Dunk-Low-GORE-TEX-Waterproof-Shoes-for-88-free-shipping/22505496.html?iref=rss-c280",
@@ -121,6 +148,24 @@ window.DEALS = [
     "price": "$59",
     "link": "https://www.dealnews.com/Nike-Mens-Jordan-Triangle-Basketball-Shoes-for-59-free-shipping/22505439.html?iref=rss-c280",
     "date": "2026-12-15 18:17",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "nike"
+  },
+  {
+    "title": "Nike Men's Air Max Dn Shoes for $76 + free shipping",
+    "price": "$76",
+    "link": "https://www.dealnews.com/Nike-Mens-Air-Max-Dn-Shoes-for-76-free-shipping/22505417.html?iref=rss-c280",
+    "date": "2026-12-15 18:02",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "nike"
+  },
+  {
+    "title": "Nike Men's Air Liquid Max Shoes for $99 + free shipping",
+    "price": "$99",
+    "link": "https://www.dealnews.com/Nike-Mens-Air-Liquid-Max-Shoes-for-99-free-shipping/22505381.html?iref=rss-c280",
+    "date": "2026-12-15 17:34",
     "source": "DealNews",
     "currency": "USD",
     "keyword": "nike"
