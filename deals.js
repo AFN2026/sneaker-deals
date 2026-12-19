@@ -1,5 +1,32 @@
 window.DEALS = [
   {
+    "title": "New Balance Men’s DynaSoft UA800 v1 Shoes (Eclipse / Sizes 7-12.5) - Free Delivery for Members",
+    "price": "£35",
+    "link": "https://www.hotukdeals.com/deals/new-balance-mens-dynasoft-ua800-v1-shoes-eclipse-sizes-7-125-free-delivery-for-members-5069050?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=new-balance-mens-dynasoft-ua800-v1-shoes-eclipse-sizes-7-125-free-delivery-for-members-5069050",
+    "date": "2026-12-19 00:23",
+    "source": "HotUKDeals",
+    "currency": "GBP",
+    "keyword": "new balance"
+  },
+  {
+    "title": "adidas men Response Runner Shoes (Core Black / Cloud White / Cloud White) $22.4",
+    "price": "$22.4",
+    "link": "https://slickdeals.net/f/20557293-adidas-men-response-runner-shoes-core-black-cloud-white-cloud-white-22-4?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "date": "2026-12-18 23:40",
+    "source": "Slickdeals",
+    "currency": "USD",
+    "keyword": "adidas"
+  },
+  {
+    "title": "StockX Below Retail Sneaker Deals for From $64 + shipping varies",
+    "price": "$64",
+    "link": "https://www.dealnews.com/Stock-X-Below-Retail-Sneaker-Deals-for-From-64-shipping-varies/22516510.html?iref=rss-c280",
+    "date": "2026-12-18 22:32",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "nike"
+  },
+  {
     "title": "adidas x Coca-Cola Women's Samba OG Shoes for $27 + free shipping",
     "price": "$27",
     "link": "https://www.dealnews.com/adidas-x-Coca-Cola-Womens-Samba-OG-Shoes-for-27-free-shipping/22516391.html?iref=rss-c280",
@@ -79,32 +106,5 @@ window.DEALS = [
     "source": "DealNews",
     "currency": "USD",
     "keyword": "adidas"
-  },
-  {
-    "title": "Nike Men's Dunk Low GORE-TEX Waterproof Shoes for $88 + free shipping",
-    "price": "$88",
-    "link": "https://www.dealnews.com/Nike-Mens-Dunk-Low-GORE-TEX-Waterproof-Shoes-for-88-free-shipping/22505496.html?iref=rss-c280",
-    "date": "2026-12-15 19:08",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's ReactX Rejuven8 Shoes for $30 + free shipping w/ $50",
-    "price": "$30",
-    "link": "https://www.dealnews.com/Nike-Mens-React-X-Rejuven8-Shoes-for-30-free-shipping-w-50/22505476.html?iref=rss-c280",
-    "date": "2026-12-15 18:54",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Kobe Shoe Deals: Extra 25% off + free shipping w/ $50",
-    "price": "$50",
-    "link": "https://www.dealnews.com/Nike-Kobe-Shoe-Deals-Extra-25-off-free-shipping-w-50/22505459.html?iref=rss-c280",
-    "date": "2026-12-15 18:32",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
   }
 ];
