@@ -1,12 +1,12 @@
 window.DEALS = [
   {
-    "title": "Lanterns - Season 1 (UHD) To Buy - Prime Video",
-    "price": "£8.99",
-    "link": "https://www.hotukdeals.com/deals/lanterns-season-1-uhd-to-buy-prime-video-5069764?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=lanterns-season-1-uhd-to-buy-prime-video-5069764",
-    "date": "2026-12-20 02:18",
+    "title": "Adidas Terrex Sale - up to 64% off Hiking Shoes, Hoodies, Jackets & more eg Womens Terrex Fleece Jacket / Mens Terrex 2 Layer Jacket £30.99",
+    "price": "£30.99",
+    "link": "https://www.hotukdeals.com/deals/adidas-terrex-sale-up-to-64-off-hiking-shoes-hoodies-jackets-more-eg-womens-terrex-fleece-jacket-mens-terrex-2-layer-jacket-ps3099-5069949?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=adidas-terrex-sale-up-to-64-off-hiking-shoes-hoodies-jackets-more-eg-womens-terrex-fleece-jacket-mens-terrex-2-layer-jacket-ps3099-5069949",
+    "date": "2026-12-20 11:06",
     "source": "HotUKDeals",
     "currency": "GBP",
-    "keyword": "jordan"
+    "keyword": "adidas"
   },
   {
     "title": "Foot Locker Men's Holiday Sale for Up to 60% off + extra 20% to 25% off over $100 + free shipping",
@@ -27,103 +27,40 @@ window.DEALS = [
     "keyword": "new balance"
   },
   {
-    "title": "Nike Men's Burrow Slippers for $31 + free shipping w/ $50",
-    "price": "$31",
-    "link": "https://www.dealnews.com/Nike-Mens-Burrow-Slippers-for-31-free-shipping-w-50/22519537.html?iref=rss-c280",
-    "date": "2026-12-19 15:16",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's Flex Train Shoes for $31 + free shipping w/ $50",
-    "price": "$31",
-    "link": "https://www.dealnews.com/Nike-Mens-Flex-Train-Shoes-for-31-free-shipping-w-50/22500578.html?iref=rss-c280",
-    "date": "2026-12-19 15:13",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's Kobe Offcourt Slides for $17 + free shipping w/ $50",
-    "price": "$17",
-    "link": "https://www.dealnews.com/Nike-Mens-Kobe-Offcourt-Slides-for-17-free-shipping-w-50/22519524.html?iref=rss-c280",
-    "date": "2026-12-19 15:12",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Air Max Shoes Deals: Up to 60% off + extra 25% off + free shipping w/ $50",
-    "price": "$50",
-    "link": "https://www.dealnews.com/Nike-Air-Max-Shoes-Deals-Up-to-60-off-extra-25-off-free-shipping-w-50/22500703.html?iref=rss-c280",
-    "date": "2026-12-19 15:04",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's Slides for From $13, ending today + free shipping w/ $50",
-    "price": "$13,",
-    "link": "https://www.dealnews.com/Nike-Mens-Slides-for-From-13-ending-today-free-shipping-w-50/22497508.html?iref=rss-c280",
-    "date": "2026-12-19 15:02",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Finish Strong Jordan Shoes Deals: Up to 60% off + extra 25% off + free shipping w/ $50",
-    "price": "$50",
-    "link": "https://www.dealnews.com/Nike-Finish-Strong-Jordan-Shoes-Deals-Up-to-60-off-extra-25-off-free-shipping-w-50/22497492.html?iref=rss-c280",
-    "date": "2026-12-19 15:01",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Finish Strong Men's Shoes Deals: Up to 60% off + extra 25% off + free shipping w/ $50",
-    "price": "$50",
-    "link": "https://www.dealnews.com/Nike-Finish-Strong-Mens-Shoes-Deals-Up-to-60-off-extra-25-off-free-shipping-w-50/22497459.html?iref=rss-c280",
-    "date": "2026-12-19 14:59",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's Free Run 5.0 Running Shoes for $40 + free shipping w/ $50",
-    "price": "$40",
-    "link": "https://www.dealnews.com/Nike-Mens-Free-Run-5-0-Running-Shoes-for-40-free-shipping-w-50/22519283.html?iref=rss-c280",
-    "date": "2026-12-19 11:49",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's Ava Edge Shoes for $64 + free shipping",
+    "title": "StockX Below Retail Sneaker Deals for From $64 + shipping varies",
     "price": "$64",
-    "link": "https://www.dealnews.com/Nike-Mens-Ava-Edge-Shoes-for-64-free-shipping/22500917.html?iref=rss-c280",
-    "date": "2026-12-19 10:57",
+    "link": "https://www.dealnews.com/Stock-X-Below-Retail-Sneaker-Deals-for-From-64-shipping-varies/22516510.html?iref=rss-c280",
+    "date": "2026-12-18 22:32",
     "source": "DealNews",
     "currency": "USD",
     "keyword": "nike"
   },
   {
-    "title": "Nike Men's Ava X Shoes for $49 + free shipping w/ $50",
-    "price": "$49",
-    "link": "https://www.dealnews.com/Nike-Mens-Ava-X-Shoes-for-49-free-shipping-w-50/22500305.html?iref=rss-c280",
-    "date": "2026-12-19 10:56",
+    "title": "adidas x Coca-Cola Women's Samba OG Shoes for $27 + free shipping",
+    "price": "$27",
+    "link": "https://www.dealnews.com/adidas-x-Coca-Cola-Womens-Samba-OG-Shoes-for-27-free-shipping/22516391.html?iref=rss-c280",
+    "date": "2026-12-18 20:45",
     "source": "DealNews",
     "currency": "USD",
-    "keyword": "nike"
+    "keyword": "adidas"
   },
   {
-    "title": "Hello Kitty® Casual Court Sneakers $9.24+",
-    "price": "$9.24",
-    "link": "https://slickdeals.net/f/20556045-hello-kitty-casual-court-sneakers-9-24?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "date": "2026-12-18 18:26",
-    "source": "Slickdeals",
+    "title": "adidas Terrex Anylander Rain.Rdy Hiking Shoes for $53 + free shipping",
+    "price": "$53",
+    "link": "https://www.dealnews.com/adidas-Terrex-Anylander-Rain-Rdy-Hiking-Shoes-for-53-free-shipping/22512799.html?iref=rss-c280",
+    "date": "2026-12-17 20:30",
+    "source": "DealNews",
     "currency": "USD",
-    "keyword": "sneakers"
+    "keyword": "adidas"
+  },
+  {
+    "title": "adidas Terrex Shoes & Clothing Deals: Up to 60% off + extra 30% off + Free shipping",
+    "price": "$105",
+    "link": "https://www.dealnews.com/adidas-Terrex-Shoes-Clothing-Deals-Up-to-60-off-extra-30-off-Free-shipping/22512798.html?iref=rss-c280",
+    "date": "2026-12-17 20:19",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "adidas"
   },
   {
     "title": "Nike & Jordan Sneaker Deals at eBay Live for $1 starts + shipping varies",
