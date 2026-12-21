@@ -1,5 +1,50 @@
 window.DEALS = [
   {
+    "title": "adidas Essentials 3-Stripes Cotton Leggings - xxl",
+    "price": "£15.99",
+    "link": "https://www.hotukdeals.com/deals/adidas-essentials-3-stripes-cotton-leggings-xxl-5071248?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=adidas-essentials-3-stripes-cotton-leggings-xxl-5071248",
+    "date": "2026-12-21 23:47",
+    "source": "HotUKDeals",
+    "currency": "GBP",
+    "keyword": "adidas"
+  },
+  {
+    "title": "Nike Men's Ava Edge Shoes for $64 + free shipping",
+    "price": "$64",
+    "link": "https://www.dealnews.com/Nike-Mens-Ava-Edge-Shoes-for-64-free-shipping/22526358.html?iref=rss-c280",
+    "date": "2026-12-21 14:50",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "nike"
+  },
+  {
+    "title": "Nike Men's Air Max Plus Shoes for $99 + free shipping",
+    "price": "$99",
+    "link": "https://www.dealnews.com/Nike-Mens-Air-Max-Plus-Shoes-for-99-free-shipping/22526284.html?iref=rss-c280",
+    "date": "2026-12-21 13:55",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "nike"
+  },
+  {
+    "title": "adidas Women's Shoes End of Year Deals: Up to 70% off + extra 30% off + Free shipping",
+    "price": "$13",
+    "link": "https://www.dealnews.com/adidas-Womens-Shoes-End-of-Year-Deals-Up-to-70-off-extra-30-off-Free-shipping/22526283.html?iref=rss-c280",
+    "date": "2026-12-21 13:54",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "adidas"
+  },
+  {
+    "title": "Nike Air Max Shoes Deals: Up to 60% off + extra 25% off + free shipping w/ $50",
+    "price": "$50",
+    "link": "https://www.dealnews.com/Nike-Air-Max-Shoes-Deals-Up-to-60-off-extra-25-off-free-shipping-w-50/22526282.html?iref=rss-c280",
+    "date": "2026-12-21 13:53",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "nike"
+  },
+  {
     "title": "Nike Men's Flex Train Shoes for $31 + free shipping w/ $50",
     "price": "$31",
     "link": "https://www.dealnews.com/Nike-Mens-Flex-Train-Shoes-for-31-free-shipping-w-50/22526268.html?iref=rss-c280",
@@ -15,15 +60,6 @@ window.DEALS = [
     "date": "2026-12-21 13:40",
     "source": "DealNews",
     "currency": "USD",
-    "keyword": "adidas"
-  },
-  {
-    "title": "adidas Unisex Kids Adilette Aqua Slides Kids - 13",
-    "price": "£5.36",
-    "link": "https://www.hotukdeals.com/deals/adidas-unisex-kids-adilette-aqua-slides-kids-13-5070868?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=adidas-unisex-kids-adilette-aqua-slides-kids-13-5070868",
-    "date": "2026-12-21 13:18",
-    "source": "HotUKDeals",
-    "currency": "GBP",
     "keyword": "adidas"
   },
   {
@@ -90,22 +126,13 @@ window.DEALS = [
     "keyword": "nike"
   },
   {
-    "title": "Foot Locker Men's Holiday Sale for Up to 60% off + extra 20% to 25% off over $100 + free shipping",
-    "price": "$100",
-    "link": "https://www.dealnews.com/Foot-Locker-Mens-Holiday-Sale-for-Up-to-60-off-extra-20-to-25-off-over-100-free-shipping/22519579.html?iref=rss-c280",
-    "date": "2026-12-19 15:56",
-    "source": "DealNews",
+    "title": "Nike Men's Burrow Slippers (Khaki / Moon Fossil / Phantom / Rattan) $31.48",
+    "price": "$31.48",
+    "link": "https://slickdeals.net/f/20561067-nike-men-s-burrow-slippers-khaki-moon-fossil-phantom-rattan-31-48?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "date": "2026-12-19 21:08",
+    "source": "Slickdeals",
     "currency": "USD",
     "keyword": "nike"
-  },
-  {
-    "title": "New Balance Men's 2002R Shoes for $58 + free shipping",
-    "price": "$58",
-    "link": "https://www.dealnews.com/New-Balance-Mens-2002-R-Shoes-for-58-free-shipping/22519559.html?iref=rss-c280",
-    "date": "2026-12-19 15:37",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "new balance"
   },
   {
     "title": "Nike & Jordan Sneaker Deals at eBay Live for $1 starts + shipping varies",
