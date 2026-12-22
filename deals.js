@@ -1,48 +1,39 @@
 window.DEALS = [
   {
-    "title": "Nike Men's Air Max 90 Premium Shoes (Newsprint/Sequoia/Black) $61.48 + Free Shipping",
-    "price": "$61.48",
-    "link": "https://slickdeals.net/f/20571717-nike-men-s-air-max-90-premium-shoes-newsprint-sequoia-black-61-48-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "date": "2026-12-22 04:25",
-    "source": "Slickdeals",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's Marina Slides (Various Colors) $12.73 + $5 Shipping",
-    "price": "$12.73",
-    "link": "https://slickdeals.net/f/20571342-nike-men-s-marina-slides-various-colors-12-73-5-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "date": "2026-12-22 02:32",
-    "source": "Slickdeals",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Puma XP Blacktail Damascus Knife $99.99 Free Shipping Costco.com",
-    "price": "$99.99",
-    "link": "https://slickdeals.net/f/20571189-puma-xp-blacktail-damascus-knife-99-99-free-shipping-costco-com?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "date": "2026-12-22 02:02",
-    "source": "Slickdeals",
-    "currency": "USD",
+    "title": "PUMA x DORA The Explorer Bella Donna Sneakers Kids",
+    "price": "£18",
+    "link": "https://www.hotukdeals.com/deals/puma-x-dora-the-explorer-bella-donna-sneakers-trainers-kids-5071679?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=puma-x-dora-the-explorer-bella-donna-sneakers-trainers-kids-5071679",
+    "date": "2026-12-22 12:55",
+    "source": "HotUKDeals",
+    "currency": "GBP",
     "keyword": "puma"
   },
   {
-    "title": "Reebok Women's Court Advance Lifestyle Sneakers $25 + Free Store Pickup at Macy's or Free Shipping on $39+",
-    "price": "$25",
-    "link": "https://slickdeals.net/f/20570730-reebok-women-s-court-advance-lifestyle-sneakers-25-free-store-pickup-at-macy-s-or-free-shipping-on-39?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "date": "2026-12-22 00:33",
-    "source": "Slickdeals",
+    "title": "Merrell Unisex Ontario SP Sneakers for $56 + free shipping w/ $89",
+    "price": "$56",
+    "link": "https://www.dealnews.com/Merrell-Unisex-Ontario-SP-Sneakers-for-56-free-shipping-w-89/22529904.html?iref=rss-c280",
+    "date": "2026-12-22 12:18",
+    "source": "DealNews",
     "currency": "USD",
-    "keyword": "reebok"
+    "keyword": "sneakers"
   },
   {
-    "title": "adidas Men's Adilette Aqua Slides $8 + Free Shipping New Customers",
-    "price": "$8",
-    "link": "https://slickdeals.net/f/20568723-adidas-men-s-adilette-aqua-slides-8-free-shipping-new-customers?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "date": "2026-12-21 17:58",
+    "title": "Saucony Men's Hurricane 25 Sneakers for $80 + free shipping",
+    "price": "$80",
+    "link": "https://www.dealnews.com/Saucony-Mens-Hurricane-25-Sneakers-for-80-free-shipping/22529687.html?iref=rss-c280",
+    "date": "2026-12-22 09:06",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "sneakers"
+  },
+  {
+    "title": "Nike Men's Air Max 2017 Shoes (Light Bone / Matte Silver / Off White) $92.98",
+    "price": "$92.98",
+    "link": "https://slickdeals.net/f/20572137-nike-men-s-air-max-2017-shoes-light-bone-matte-silver-off-white-92-98?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "date": "2026-12-22 07:28",
     "source": "Slickdeals",
     "currency": "USD",
-    "keyword": "adidas"
+    "keyword": "nike"
   },
   {
     "title": "Nike Men's Ava Edge Shoes for $64 + free shipping",
@@ -130,33 +121,6 @@ window.DEALS = [
     "price": "$50",
     "link": "https://www.dealnews.com/Nike-Finish-Strong-Jordan-Shoes-Deals-Up-to-60-off-extra-25-off-free-shipping-w-50/22522756.html?iref=rss-c280",
     "date": "2026-12-20 16:28",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's Air Force 1 '07 LV8 Shoes for $71 + free shipping",
-    "price": "$71",
-    "link": "https://www.dealnews.com/Nike-Mens-Air-Force-1-07-LV8-Shoes-for-71-free-shipping/22522755.html?iref=rss-c280",
-    "date": "2026-12-20 16:26",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Finish Strong Air Force 1 Deals: Up to 60% off + extra 25% off + free shipping w/ $50",
-    "price": "$50",
-    "link": "https://www.dealnews.com/Nike-Finish-Strong-Air-Force-1-Deals-Up-to-60-off-extra-25-off-free-shipping-w-50/22522754.html?iref=rss-c280",
-    "date": "2026-12-20 16:24",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Finish Strong Men's Shoes Deals: Extra 25% off + free shipping w/ $50",
-    "price": "$50",
-    "link": "https://www.dealnews.com/Nike-Finish-Strong-Mens-Shoes-Deals-Extra-25-off-free-shipping-w-50/22522753.html?iref=rss-c280",
-    "date": "2026-12-20 16:21",
     "source": "DealNews",
     "currency": "USD",
     "keyword": "nike"
