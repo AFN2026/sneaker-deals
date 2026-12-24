@@ -1,5 +1,140 @@
 window.DEALS = [
   {
+    "title": "adidas Running Supernova Glide trainers in grey and red",
+    "price": "£43.99",
+    "link": "https://www.hotukdeals.com/deals/adidas-running-supernova-glide-5073647?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=adidas-running-supernova-glide-5073647",
+    "date": "2026-12-24 21:51",
+    "source": "HotUKDeals",
+    "currency": "GBP",
+    "keyword": "adidas"
+  },
+  {
+    "title": "Shai 001 - Basketball Shoe - Free Delivery With Sign Up",
+    "price": "£33.74",
+    "link": "https://www.hotukdeals.com/deals/shai-001-basketball-shoe-down-from-ps130-in-october-2026-free-delivery-if-you-sign-up-as-a-member-5073645?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=shai-001-basketball-shoe-down-from-ps130-in-october-2026-free-delivery-if-you-sign-up-as-a-member-5073645",
+    "date": "2026-12-24 21:47",
+    "source": "HotUKDeals",
+    "currency": "GBP",
+    "keyword": "nike"
+  },
+  {
+    "title": "Wardogs - PC Key",
+    "price": "£19.99",
+    "link": "https://www.hotukdeals.com/deals/wardogs-pc-key-5073636?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=wardogs-pc-key-5073636",
+    "date": "2026-12-24 21:22",
+    "source": "HotUKDeals",
+    "currency": "GBP",
+    "keyword": "converse"
+  },
+  {
+    "title": "Madden NYC Men's M-Macc Moc Toe Sneakers for $16 + free shipping w/ $35",
+    "price": "$16",
+    "link": "https://www.dealnews.com/Madden-NYC-Mens-M-Macc-Moc-Toe-Sneakers-for-16-free-shipping-w-35/22535883.html?iref=rss-c280",
+    "date": "2026-12-24 21:07",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "sneakers"
+  },
+  {
+    "title": "Avia Men's PR4790 Performance Sneakers for $20 + free shipping w/ $35",
+    "price": "$20",
+    "link": "https://www.dealnews.com/Avia-Mens-PR4790-Performance-Sneakers-for-20-free-shipping-w-35/22535841.html?iref=rss-c280",
+    "date": "2026-12-24 20:35",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "sneakers"
+  },
+  {
+    "title": "Cole Haan Men's Grand Crosscourt Premier Leather Sneakers for $120 + free shipping",
+    "price": "$120",
+    "link": "https://www.dealnews.com/Cole-Haan-Mens-Grand-Crosscourt-Premier-Leather-Sneakers-for-120-free-shipping/22535639.html?iref=rss-c280",
+    "date": "2026-12-24 18:13",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "sneakers"
+  },
+  {
+    "title": "adidas Men's Predator Sala Sneakers for $45 + free shipping",
+    "price": "$45",
+    "link": "https://www.dealnews.com/adidas-Mens-Predator-Sala-Sneakers-for-45-free-shipping/22535612.html?iref=rss-c280",
+    "date": "2026-12-24 17:51",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "adidas"
+  },
+  {
+    "title": "Nike Men's Flex Experience Run 12 Shoes for $45 + free shipping w/ $50",
+    "price": "$45",
+    "link": "https://www.dealnews.com/Nike-Mens-Flex-Experience-Run-12-Shoes-for-45-free-shipping-w-50/22535456.html?iref=rss-c280",
+    "date": "2026-12-24 15:45",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "nike"
+  },
+  {
+    "title": "Nike Men's Free 2025 Shoes for $55 + free shipping",
+    "price": "$55",
+    "link": "https://www.dealnews.com/Nike-Mens-Free-2025-Shoes-for-55-free-shipping/22535455.html?iref=rss-c280",
+    "date": "2026-12-24 15:39",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "nike"
+  },
+  {
+    "title": "Nike SB Zoom Janoski OG+ Skate Shoes for $53 + free shipping",
+    "price": "$53",
+    "link": "https://www.dealnews.com/Nike-SB-Zoom-Janoski-OG-Skate-Shoes-for-53-free-shipping/22535439.html?iref=rss-c280",
+    "date": "2026-12-24 15:18",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "nike"
+  },
+  {
+    "title": "Nike Men's Free Run 5.0 Shoes for $40 + free shipping w/ $50",
+    "price": "$40",
+    "link": "https://www.dealnews.com/Nike-Mens-Free-Run-5-0-Shoes-for-40-free-shipping-w-50/22535422.html?iref=rss-c280",
+    "date": "2026-12-24 15:12",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "nike"
+  },
+  {
+    "title": "Nike Men's Kobe Air Force 1 Low Shoes for $67 + free shipping",
+    "price": "$67",
+    "link": "https://www.dealnews.com/Nike-Mens-Kobe-Air-Force-1-Low-Shoes-for-67-free-shipping/22535404.html?iref=rss-c280",
+    "date": "2026-12-24 14:57",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "nike"
+  },
+  {
+    "title": "Nike Men's Ava Edge Shoes for $64 + free shipping",
+    "price": "$64",
+    "link": "https://www.dealnews.com/Nike-Mens-Ava-Edge-Shoes-for-64-free-shipping/22526358.html?iref=rss-c280",
+    "date": "2026-12-24 14:51",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "nike"
+  },
+  {
+    "title": "Nike Men's Air Max Plus Shoes for $99 + free shipping",
+    "price": "$99",
+    "link": "https://www.dealnews.com/Nike-Mens-Air-Max-Plus-Shoes-for-99-free-shipping/22526284.html?iref=rss-c280",
+    "date": "2026-12-24 14:51",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "nike"
+  },
+  {
+    "title": "Nike Men's Ava X Shoes for $49 + free shipping",
+    "price": "$49",
+    "link": "https://www.dealnews.com/Nike-Mens-Ava-X-Shoes-for-49-free-shipping/22522773.html?iref=rss-c280",
+    "date": "2026-12-24 14:48",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "nike"
+  },
+  {
     "title": "Madden NYC Men's M-Mirror Fashion Low-Top Sneakers for $18 + free shipping w/ $35",
     "price": "$18",
     "link": "https://www.dealnews.com/Madden-NYC-Mens-M-Mirror-Fashion-Low-Top-Sneakers-for-18-free-shipping-w-35/22535178.html?iref=rss-c280",
@@ -7,15 +142,6 @@ window.DEALS = [
     "source": "DealNews",
     "currency": "USD",
     "keyword": "sneakers"
-  },
-  {
-    "title": "Nike Men's Air Visi Pro VI Nubuck Basketball Shoes (Black / Anthracite) $42.73",
-    "price": "$42.73",
-    "link": "https://slickdeals.net/f/20582658-nike-men-s-air-visi-pro-vi-nubuck-basketball-shoes-black-anthracite-42-73?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "date": "2026-12-24 09:13",
-    "source": "Slickdeals",
-    "currency": "USD",
-    "keyword": "nike"
   },
   {
     "title": "Vans Men's Authentic Shoe for $27 + free shipping w/ $50",
@@ -34,114 +160,6 @@ window.DEALS = [
     "source": "DealNews",
     "currency": "USD",
     "keyword": "vans"
-  },
-  {
-    "title": "Nike Big Kids' Dunk Low x LEGO Collection Shoes for $49 + free shipping w/ $50",
-    "price": "$49",
-    "link": "https://www.dealnews.com/Nike-Big-Kids-Dunk-Low-x-LEGO-Collection-Shoes-for-49-free-shipping-w-50/22533177.html?iref=rss-c280",
-    "date": "2026-12-23 18:54",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's Air Visi Pro VI Nubuck Basketball Shoes for $43 + free shipping w/ $50",
-    "price": "$43",
-    "link": "https://www.dealnews.com/Nike-Mens-Air-Visi-Pro-VI-Nubuck-Basketball-Shoes-for-43-free-shipping-w-50/22533162.html?iref=rss-c280",
-    "date": "2026-12-23 18:43",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's Revolution 8 Road Running Shoes for $43 + free shipping w/ $50",
-    "price": "$43",
-    "link": "https://www.dealnews.com/Nike-Mens-Revolution-8-Road-Running-Shoes-for-43-free-shipping-w-50/22533159.html?iref=rss-c280",
-    "date": "2026-12-23 18:37",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's Air Jordan 6 Retro \"Black & White\" Shoes for $129 in cart + free shipping",
-    "price": "$129",
-    "link": "https://www.dealnews.com/Nike-Mens-Air-Jordan-6-Retro-Black-White-Shoes-for-129-in-cart-free-shipping/22533144.html?iref=rss-c280",
-    "date": "2026-12-23 18:25",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's Air Jordan 4 Retro Tour Yellow Shoes for $132 in cart + free shipping",
-    "price": "$132",
-    "link": "https://www.dealnews.com/Nike-Mens-Air-Jordan-4-Retro-Tour-Yellow-Shoes-for-132-in-cart-free-shipping/22533139.html?iref=rss-c280",
-    "date": "2026-12-23 18:19",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's ReactX Rejuven8 Shoes for $30 + free shipping w/ $50",
-    "price": "$30",
-    "link": "https://www.dealnews.com/Nike-Mens-React-X-Rejuven8-Shoes-for-30-free-shipping-w-50/22533123.html?iref=rss-c280",
-    "date": "2026-12-23 18:02",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Finish Strong Men's Shoe Deals for From $13, sneakers from $34 + free shipping w/ $50",
-    "price": "$13,",
-    "link": "https://www.dealnews.com/Nike-Finish-Strong-Mens-Shoe-Deals-for-From-13-sneakers-from-34-free-shipping-w-50/22533110.html?iref=rss-c280",
-    "date": "2026-12-23 17:52",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Finish Strong Air Max Shoe Deals: Up to 48% off + extra 25% off + free shipping w/ $50",
-    "price": "$50",
-    "link": "https://www.dealnews.com/Nike-Finish-Strong-Air-Max-Shoe-Deals-Up-to-48-off-extra-25-off-free-shipping-w-50/22533077.html?iref=rss-c280",
-    "date": "2026-12-23 17:26",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Avia Men's 02 Air Trainer Sneakers for $13 + free shipping w/ $35",
-    "price": "$13",
-    "link": "https://www.dealnews.com/Avia-Mens-02-Air-Trainer-Sneakers-for-13-free-shipping-w-35/22533042.html?iref=rss-c280",
-    "date": "2026-12-23 16:53",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "sneakers"
-  },
-  {
-    "title": "lululemon Shoe Specials for From $29, sneakers from $69 + free shipping",
-    "price": "$29,",
-    "link": "https://www.dealnews.com/lululemon-Shoe-Specials-for-From-29-sneakers-from-69-free-shipping/22532943.html?iref=rss-c280",
-    "date": "2026-12-23 15:44",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "sneakers"
-  },
-  {
-    "title": "adidas Originals Men's 3-Stripes 8\" Engineered Shorts (Sandy Pink) $8.98 + Free Shipping on $49+",
-    "price": "$8.98",
-    "link": "https://slickdeals.net/f/20574177-adidas-originals-men-s-3-stripes-8-engineered-shorts-sandy-pink-8-98-free-shipping-on-49?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "date": "2026-12-22 16:39",
-    "source": "Slickdeals",
-    "currency": "USD",
-    "keyword": "adidas"
-  },
-  {
-    "title": "Nike Women's Cortez Shoes (Metallic Red Bronze/Rose Whisper/Sail) $41.98 + $5 Shipping",
-    "price": "$41.98",
-    "link": "https://slickdeals.net/f/20571186-nike-women-s-cortez-shoes-metallic-red-bronze-rose-whisper-sail-41-98-5-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "date": "2026-12-22 02:02",
-    "source": "Slickdeals",
-    "currency": "USD",
-    "keyword": "nike"
   },
   {
     "title": "Nike & Jordan Sneaker Deals at eBay Live for $1 starts + shipping varies",
