@@ -1,5 +1,23 @@
 window.DEALS = [
   {
+    "title": "Vans Men's Authentic Shoe for $27 + free shipping w/ $50",
+    "price": "$27",
+    "link": "https://www.dealnews.com/Vans-Mens-Authentic-Shoe-for-27-free-shipping-w-50/22533436.html?iref=rss-c280",
+    "date": "2026-12-23 23:27",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "vans"
+  },
+  {
+    "title": "Vans Holiday Steals Doorbusters: Up to 57% off + free shipping w/ $50",
+    "price": "$50",
+    "link": "https://www.dealnews.com/Vans-Holiday-Steals-Doorbusters-Up-to-57-off-free-shipping-w-50/22533434.html?iref=rss-c280",
+    "date": "2026-12-23 23:17",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "vans"
+  },
+  {
     "title": "Nike Big Kids' Dunk Low x LEGO Collection Shoes for $49 + free shipping w/ $50",
     "price": "$49",
     "link": "https://www.dealnews.com/Nike-Big-Kids-Dunk-Low-x-LEGO-Collection-Shoes-for-49-free-shipping-w-50/22533177.html?iref=rss-c280",
