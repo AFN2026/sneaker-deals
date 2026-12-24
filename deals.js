@@ -1,5 +1,23 @@
 window.DEALS = [
   {
+    "title": "Madden NYC Men's M-Mirror Fashion Low-Top Sneakers for $18 + free shipping w/ $35",
+    "price": "$18",
+    "link": "https://www.dealnews.com/Madden-NYC-Mens-M-Mirror-Fashion-Low-Top-Sneakers-for-18-free-shipping-w-35/22535178.html?iref=rss-c280",
+    "date": "2026-12-24 11:29",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "sneakers"
+  },
+  {
+    "title": "Nike Men's Air Visi Pro VI Nubuck Basketball Shoes (Black / Anthracite) $42.73",
+    "price": "$42.73",
+    "link": "https://slickdeals.net/f/20582658-nike-men-s-air-visi-pro-vi-nubuck-basketball-shoes-black-anthracite-42-73?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "date": "2026-12-24 09:13",
+    "source": "Slickdeals",
+    "currency": "USD",
+    "keyword": "nike"
+  },
+  {
     "title": "Vans Men's Authentic Shoe for $27 + free shipping w/ $50",
     "price": "$27",
     "link": "https://www.dealnews.com/Vans-Mens-Authentic-Shoe-for-27-free-shipping-w-50/22533436.html?iref=rss-c280",
@@ -108,56 +126,20 @@ window.DEALS = [
     "keyword": "sneakers"
   },
   {
-    "title": "Nike Men's Book 2 JB Shoes for $70 + free shipping",
-    "price": "$70",
-    "link": "https://www.dealnews.com/Nike-Mens-Book-2-JB-Shoes-for-70-free-shipping/22532696.html?iref=rss-c280",
-    "date": "2026-12-23 12:42",
-    "source": "DealNews",
+    "title": "adidas Originals Men's 3-Stripes 8\" Engineered Shorts (Sandy Pink) $8.98 + Free Shipping on $49+",
+    "price": "$8.98",
+    "link": "https://slickdeals.net/f/20574177-adidas-originals-men-s-3-stripes-8-engineered-shorts-sandy-pink-8-98-free-shipping-on-49?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "date": "2026-12-22 16:39",
+    "source": "Slickdeals",
     "currency": "USD",
-    "keyword": "nike"
+    "keyword": "adidas"
   },
   {
-    "title": "Nike Men's Calm Mules for from $41 + free shipping w/ $50",
-    "price": "$41",
-    "link": "https://www.dealnews.com/Nike-Mens-Calm-Mules-for-from-41-free-shipping-w-50/22532678.html?iref=rss-c280",
-    "date": "2026-12-23 12:30",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's Air Force 1 '07 LX Vibram Shoes for $58 + free shipping",
-    "price": "$58",
-    "link": "https://www.dealnews.com/Nike-Mens-Air-Force-1-07-LX-Vibram-Shoes-for-58-free-shipping/22532674.html?iref=rss-c280",
-    "date": "2026-12-23 12:21",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's Free Metcon 7 Shoes for $56 + free shipping",
-    "price": "$56",
-    "link": "https://www.dealnews.com/Nike-Mens-Free-Metcon-7-Shoes-for-56-free-shipping/22532655.html?iref=rss-c280",
-    "date": "2026-12-23 12:13",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's Court Vision SE Shoes for $47 + free shipping w/ $50",
-    "price": "$47",
-    "link": "https://www.dealnews.com/Nike-Mens-Court-Vision-SE-Shoes-for-47-free-shipping-w-50/22532653.html?iref=rss-c280",
-    "date": "2026-12-23 12:08",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's Air Max 95 Big Bubble Premium Shoes for $76 + free shipping",
-    "price": "$76",
-    "link": "https://www.dealnews.com/Nike-Mens-Air-Max-95-Big-Bubble-Premium-Shoes-for-76-free-shipping/22532652.html?iref=rss-c280",
-    "date": "2026-12-23 12:05",
-    "source": "DealNews",
+    "title": "Nike Women's Cortez Shoes (Metallic Red Bronze/Rose Whisper/Sail) $41.98 + $5 Shipping",
+    "price": "$41.98",
+    "link": "https://slickdeals.net/f/20571186-nike-women-s-cortez-shoes-metallic-red-bronze-rose-whisper-sail-41-98-5-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "date": "2026-12-22 02:02",
+    "source": "Slickdeals",
     "currency": "USD",
     "keyword": "nike"
   },
