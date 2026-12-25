@@ -90,28 +90,10 @@ window.DEALS = [
     "keyword": "nike"
   },
   {
-    "title": "Madden NYC Men's M-Mirror Fashion Low-Top Sneakers for $18 + free shipping w/ $35",
-    "price": "$18",
-    "link": "https://www.dealnews.com/Madden-NYC-Mens-M-Mirror-Fashion-Low-Top-Sneakers-for-18-free-shipping-w-35/22535178.html?iref=rss-c280",
-    "date": "2026-12-24 11:29",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "sneakers"
-  },
-  {
-    "title": "Nike Women's Total90 Shox Magia Shoes (Various Colors) $61.48 + Free Shipping",
-    "price": "$61.48",
-    "link": "https://slickdeals.net/f/20571084-nike-women-s-total90-shox-magia-shoes-various-colors-61-48-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "date": "2026-12-22 01:49",
-    "source": "Slickdeals",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "$25.00: adidas Men's Adi Advantage Golf Shorts (Sizes 28, 30, 38, & 40)",
-    "price": "$25.00",
-    "link": "https://slickdeals.net/f/20556690-25-00-adidas-men-s-adi-advantage-golf-shorts-sizes-28-30-38-40?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "date": "2026-12-18 21:23",
+    "title": "adidas men GAZELLE INDOOR Shoes (Dusky Bronze / Off White / Magic Beige) $48",
+    "price": "$48",
+    "link": "https://slickdeals.net/f/20561289-adidas-men-gazelle-indoor-shoes-dusky-bronze-off-white-magic-beige-48?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "date": "2026-12-19 22:27",
     "source": "Slickdeals",
     "currency": "USD",
     "keyword": "adidas"
