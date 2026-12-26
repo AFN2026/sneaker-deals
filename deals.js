@@ -1,11 +1,29 @@
 window.DEALS = [
   {
-    "title": "Liverpool Away Football Shirt 95/96 - Free C&C / Delivery for Members",
-    "price": "£45",
-    "link": "https://www.hotukdeals.com/deals/liverpool-away-shirt-9596-free-cc-adidas-stores-5074552?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=liverpool-away-shirt-9596-free-cc-adidas-stores-5074552",
-    "date": "2026-12-26 11:33",
+    "title": "adidas Originals Handball Spezial Trainer Core Black Better Scarlet Gum - UK Size 6",
+    "price": "£35",
+    "link": "https://www.hotukdeals.com/deals/adidas-originals-handball-spezial-trainer-core-black-better-scarlet-gum-uk-size-6-5074976?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=adidas-originals-handball-spezial-trainer-core-black-better-scarlet-gum-uk-size-6-5074976",
+    "date": "2026-12-26 20:30",
     "source": "HotUKDeals",
     "currency": "GBP",
+    "keyword": "adidas"
+  },
+  {
+    "title": "Women's Reebok College Wide Leg Joggers Grey",
+    "price": "£15",
+    "link": "https://www.hotukdeals.com/deals/womens-reebok-college-wide-leg-joggers-grey-5074967?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=womens-reebok-college-wide-leg-joggers-grey-5074967",
+    "date": "2026-12-26 20:18",
+    "source": "HotUKDeals",
+    "currency": "GBP",
+    "keyword": "reebok"
+  },
+  {
+    "title": "adidas Women's Grand Court 2.0 Shoes for $21 + free shipping",
+    "price": "$21",
+    "link": "https://www.dealnews.com/adidas-Womens-Grand-Court-2-0-Shoes-for-21-free-shipping/22540074.html?iref=rss-c280",
+    "date": "2026-12-26 15:14",
+    "source": "DealNews",
+    "currency": "USD",
     "keyword": "adidas"
   },
   {
@@ -43,15 +61,6 @@ window.DEALS = [
     "source": "DealNews",
     "currency": "USD",
     "keyword": "new balance"
-  },
-  {
-    "title": "Madden NYC Men's M-Macc Moc Toe Sneakers for $16 + free shipping w/ $35",
-    "price": "$16",
-    "link": "https://www.dealnews.com/Madden-NYC-Mens-M-Macc-Moc-Toe-Sneakers-for-16-free-shipping-w-35/22535883.html?iref=rss-c280",
-    "date": "2026-12-24 21:07",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "sneakers"
   },
   {
     "title": "Nike & Jordan Sneaker Deals at eBay Live for $1 starts + shipping varies",
