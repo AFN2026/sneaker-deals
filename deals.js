@@ -1,5 +1,14 @@
 window.DEALS = [
   {
+    "title": "Tommy Hilfiger Men’s Vulcanised Trainers, Black (Black), 9",
+    "price": "£22.80",
+    "link": "https://www.hotukdeals.com/deals/tommy-hilfiger-mens-vulcanised-trainers-black-black-9-5077283?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=tommy-hilfiger-mens-vulcanised-trainers-black-black-9-5077283",
+    "date": "2026-12-30 02:31",
+    "source": "HotUKDeals",
+    "currency": "GBP",
+    "keyword": "trainers"
+  },
+  {
     "title": "New Balance Men's Fresh Foam X Kaiha Road V2 Shoes for $47 + free shipping",
     "price": "$47",
     "link": "https://www.dealnews.com/New-Balance-Mens-Fresh-Foam-X-Kaiha-Road-V2-Shoes-for-47-free-shipping/22548813.html?iref=rss-c280",
@@ -54,22 +63,13 @@ window.DEALS = [
     "keyword": "nike"
   },
   {
-    "title": "Keen Women's KS Mino Leather Sneakers (9 only) for $36 + free shipping w/ Prime",
-    "price": "$36",
-    "link": "https://www.dealnews.com/Keen-Womens-KS-Mino-Leather-Sneakers-9-only-for-36-free-shipping-w-Prime/22546129.html?iref=rss-c280",
-    "date": "2026-12-29 00:44",
-    "source": "DealNews",
+    "title": "Nike SB Zoom Nyjah 4 Skate Shoes (Black / Black / White / White) $47.97",
+    "price": "$47.97",
+    "link": "https://slickdeals.net/f/20594073-nike-sb-zoom-nyjah-4-skate-shoes-black-black-white-white-47-97?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "date": "2026-12-27 07:34",
+    "source": "Slickdeals",
     "currency": "USD",
-    "keyword": "sneakers"
-  },
-  {
-    "title": "PUMA Men's Avant Tour Leather Golf Shoes for $50 + free shipping w/ Prime",
-    "price": "$50",
-    "link": "https://www.dealnews.com/PUMA-Mens-Avant-Tour-Leather-Golf-Shoes-for-50-free-shipping-w-Prime/22546121.html?iref=rss-c280",
-    "date": "2026-12-29 00:21",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "puma"
+    "keyword": "nike"
   },
   {
     "title": "Nike & Jordan Sneaker Deals at eBay Live for $1 starts + shipping varies",
