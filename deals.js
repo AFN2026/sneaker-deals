@@ -1,12 +1,84 @@
 window.DEALS = [
   {
-    "title": "EasyAcc 1200ml Electric Dehumidifier, White / Black - Sold by Heylive.Store / FBA",
-    "price": "£33.99",
-    "link": "https://www.hotukdeals.com/deals/1200ml-electric-dehumidifier-easyacc-5077641?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=1200ml-electric-dehumidifier-easyacc-5077641",
-    "date": "2026-12-30 12:51",
-    "source": "HotUKDeals",
-    "currency": "GBP",
-    "keyword": "vans"
+    "title": "adidas Men's Daily 4.0 Sneakers for $38 + free shipping w/ Prime",
+    "price": "$38",
+    "link": "https://www.dealnews.com/adidas-Mens-Daily-4-0-Sneakers-for-38-free-shipping-w-Prime/22551682.html?iref=rss-c280",
+    "date": "2026-12-30 22:48",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "adidas"
+  },
+  {
+    "title": "Calvin Klein Men's Haffen Sneakers for From $45 + free shipping w/ Prime",
+    "price": "$45",
+    "link": "https://www.dealnews.com/Calvin-Klein-Mens-Haffen-Sneakers-for-From-45-free-shipping-w-Prime/22551669.html?iref=rss-c280",
+    "date": "2026-12-30 22:41",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "sneakers"
+  },
+  {
+    "title": "PUMA Men's Fusion Grip ST Golf Shoes for $40 + free shipping w/ Prime",
+    "price": "$40",
+    "link": "https://www.dealnews.com/PUMA-Mens-Fusion-Grip-ST-Golf-Shoes-for-40-free-shipping-w-Prime/22551618.html?iref=rss-c280",
+    "date": "2026-12-30 21:45",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "puma"
+  },
+  {
+    "title": "Nike Men's S.T. Charge PE Basketball Shoes for $70 + free shipping for FLX Rewards members",
+    "price": "$70",
+    "link": "https://www.dealnews.com/Nike-Mens-S-T-Charge-PE-Basketball-Shoes-for-70-free-shipping-for-FLX-Rewards-members/22551467.html?iref=rss-c280",
+    "date": "2026-12-30 19:07",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "nike"
+  },
+  {
+    "title": "Nike Women's MC Trainer 4 Training Shoes for $35 + free shipping w/ $50",
+    "price": "$35",
+    "link": "https://www.dealnews.com/Nike-Womens-MC-Trainer-4-Training-Shoes-for-35-free-shipping-w-50/22551407.html?iref=rss-c280",
+    "date": "2026-12-30 18:23",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "nike"
+  },
+  {
+    "title": "Nike Women's Pacific Suede Shoes for $33 + free shipping w/ $50",
+    "price": "$33",
+    "link": "https://www.dealnews.com/Nike-Womens-Pacific-Suede-Shoes-for-33-free-shipping-w-50/22551406.html?iref=rss-c280",
+    "date": "2026-12-30 18:21",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "nike"
+  },
+  {
+    "title": "Nike Women's Air Max Torch 4 Shoes for $46 + free shipping",
+    "price": "$46",
+    "link": "https://www.dealnews.com/Nike-Womens-Air-Max-Torch-4-Shoes-for-46-free-shipping/22551382.html?iref=rss-c280",
+    "date": "2026-12-30 18:05",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "nike"
+  },
+  {
+    "title": "Skechers Men's Max Cushioning Endeavour Sneakers for $40 + free shipping",
+    "price": "$40",
+    "link": "https://www.dealnews.com/Skechers-Mens-Max-Cushioning-Endeavour-Sneakers-for-40-free-shipping/22551363.html?iref=rss-c280",
+    "date": "2026-12-30 17:52",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "sneakers"
+  },
+  {
+    "title": "Nike Women's Court Vision Low LX Shoes for $64 + free shipping",
+    "price": "$64",
+    "link": "https://www.dealnews.com/Nike-Womens-Court-Vision-Low-LX-Shoes-for-64-free-shipping/22551234.html?iref=rss-c280",
+    "date": "2026-12-30 16:16",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "nike"
   },
   {
     "title": "Zappos End Of Year Sale: Up to 45% off + extra 25% off + free shipping",
@@ -43,51 +115,6 @@ window.DEALS = [
     "source": "DealNews",
     "currency": "USD",
     "keyword": "nike"
-  },
-  {
-    "title": "Nike Women's Air Max Torch 4 Shoes (Various Sizes) $45.73 w/ Coupon",
-    "price": "$45.73",
-    "link": "https://slickdeals.net/f/20606991-nike-women-s-air-max-torch-4-shoes-various-sizes-45-73-w-coupon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "date": "2026-12-30 07:23",
-    "source": "Slickdeals",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "New Balance Men's Fresh Foam X Kaiha Road V2 Shoes for $47 + free shipping",
-    "price": "$47",
-    "link": "https://www.dealnews.com/New-Balance-Mens-Fresh-Foam-X-Kaiha-Road-V2-Shoes-for-47-free-shipping/22548813.html?iref=rss-c280",
-    "date": "2026-12-29 18:06",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "new balance"
-  },
-  {
-    "title": "Nike Men's Dunk Low Sneakers for $70 + free shipping for FLX Rewards members",
-    "price": "$70",
-    "link": "https://www.dealnews.com/Nike-Mens-Dunk-Low-Sneakers-for-70-free-shipping-for-FLX-Rewards-members/22548792.html?iref=rss-c280",
-    "date": "2026-12-29 17:56",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Unisex Precision 7 Basketball Shoes for $38 + free shipping",
-    "price": "$38",
-    "link": "https://www.dealnews.com/Nike-Unisex-Precision-7-Basketball-Shoes-for-38-free-shipping/22548661.html?iref=rss-c280",
-    "date": "2026-12-29 16:17",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "adidas Women's Hyperboost Edge Running Shoes for $68 + free shipping",
-    "price": "$68",
-    "link": "https://www.dealnews.com/adidas-Womens-Hyperboost-Edge-Running-Shoes-for-68-free-shipping/22548597.html?iref=rss-c280",
-    "date": "2026-12-29 15:32",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "adidas"
   },
   {
     "title": "Nike & Jordan Sneaker Deals at eBay Live for $1 starts + shipping varies",
