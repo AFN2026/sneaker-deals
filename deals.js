@@ -1,30 +1,39 @@
 window.DEALS = [
   {
-    "title": "PUMA Palermo Leather Sneakers Unisex Black Feather Gray Gum 396464 03 Sizes UK 3 to 10.5",
-    "price": "£34",
-    "link": "https://www.hotukdeals.com/deals/puma-palermo-leather-sneakers-unisex-black-feather-gray-gum-396464-03-sizes-uk-3-to-105-5078915?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=puma-palermo-leather-sneakers-unisex-black-feather-gray-gum-396464-03-sizes-uk-3-to-105-5078915",
-    "date": "2026-12-31 21:44",
-    "source": "HotUKDeals",
-    "currency": "GBP",
-    "keyword": "puma"
-  },
-  {
-    "title": "adidas Terrex Multi Essentials Insulated Jacket Size L",
-    "price": "£33.25",
-    "link": "https://www.hotukdeals.com/deals/adidas-terrex-insulated-jacket-large-only-5078909?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=adidas-terrex-insulated-jacket-large-only-5078909",
-    "date": "2026-12-31 21:28",
+    "title": "Adidas Wales 2026 Home Socks – £2 (was £20) @ JD Sports",
+    "price": "£2",
+    "link": "https://www.hotukdeals.com/deals/adidas-wales-2026-home-socks-ps2-was-ps20-at-jd-sports-5079036?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=adidas-wales-2026-home-socks-ps2-was-ps20-at-jd-sports-5079036",
+    "date": "2027-01-01 02:13",
     "source": "HotUKDeals",
     "currency": "GBP",
     "keyword": "adidas"
   },
   {
-    "title": "Nike ACG Zegama Men's Trail Running Shoes",
-    "price": "£92.99",
-    "link": "https://www.hotukdeals.com/deals/nike-acg-zegama-mens-trail-running-shoes-5078902?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=nike-acg-zegama-mens-trail-running-shoes-5078902",
-    "date": "2026-12-31 21:09",
+    "title": "Adidas Adistar Control 5 Men's Trainers, Black – £38 (was £89.99) @ Foot Locker",
+    "price": "£38",
+    "link": "https://www.hotukdeals.com/deals/adidas-adistar-control-5-mens-trainers-black-ps38-was-ps8999-at-foot-locker-5079029?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=adidas-adistar-control-5-mens-trainers-black-ps38-was-ps8999-at-foot-locker-5079029",
+    "date": "2027-01-01 01:41",
     "source": "HotUKDeals",
     "currency": "GBP",
-    "keyword": "nike"
+    "keyword": "adidas"
+  },
+  {
+    "title": "Madden NYC Men's M-Mirror Low-Top Fashion Sneakers for $13 + free shipping w/ $35",
+    "price": "$13",
+    "link": "https://www.dealnews.com/Madden-NYC-Mens-M-Mirror-Low-Top-Fashion-Sneakers-for-13-free-shipping-w-35/22554667.html?iref=rss-c280",
+    "date": "2027-01-01 01:03",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "sneakers"
+  },
+  {
+    "title": "Belvedere Men's Rico Formal Velvet Lace-Up Sneakers for $30 + free shipping",
+    "price": "$30",
+    "link": "https://www.dealnews.com/Belvedere-Mens-Rico-Formal-Velvet-Lace-Up-Sneakers-for-30-free-shipping/22554565.html?iref=rss-c280",
+    "date": "2026-12-31 23:37",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "sneakers"
   },
   {
     "title": "Nike Men's Air Max 270 Shoes for $96 + free shipping",
@@ -187,33 +196,6 @@ window.DEALS = [
     "source": "DealNews",
     "currency": "USD",
     "keyword": "sneakers"
-  },
-  {
-    "title": "Nike Men's T90 Sneakers for $33 + free shipping w/ $60",
-    "price": "$33",
-    "link": "https://www.dealnews.com/Nike-Mens-T90-Sneakers-for-33-free-shipping-w-60/22551781.html?iref=rss-c280",
-    "date": "2026-12-31 00:38",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "New Balance Men's or Women's 1000 Shoes for $48 + free shipping w/ $99",
-    "price": "$48",
-    "link": "https://www.dealnews.com/New-Balance-Mens-or-Womens-1000-Shoes-for-48-free-shipping-w-99/22551740.html?iref=rss-c280",
-    "date": "2026-12-30 23:56",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "new balance"
-  },
-  {
-    "title": "Converse Women's or Men's Run Star Trainer Shoes for $27 + free shipping",
-    "price": "$27",
-    "link": "https://www.dealnews.com/Converse-Womens-or-Mens-Run-Star-Trainer-Shoes-for-27-free-shipping/22551724.html?iref=rss-c280",
-    "date": "2026-12-30 23:33",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "converse"
   },
   {
     "title": "Nike & Jordan Sneaker Deals at eBay Live for $1 starts + shipping varies",
