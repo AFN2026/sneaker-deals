@@ -1,20 +1,29 @@
 window.DEALS = [
   {
-    "title": "Adidas Wales 2026 Home Socks – £2 (was £20) @ JD Sports",
-    "price": "£2",
-    "link": "https://www.hotukdeals.com/deals/adidas-wales-2026-home-socks-ps2-was-ps20-at-jd-sports-5079036?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=adidas-wales-2026-home-socks-ps2-was-ps20-at-jd-sports-5079036",
-    "date": "2027-01-01 02:13",
-    "source": "HotUKDeals",
-    "currency": "GBP",
+    "title": "Nike Men's Free Metcon 7 Training Shoes for $57 + free shipping",
+    "price": "$57",
+    "link": "https://www.dealnews.com/Nike-Mens-Free-Metcon-7-Training-Shoes-for-57-free-shipping/22556809.html?iref=rss-c280",
+    "date": "2027-01-01 14:02",
+    "source": "DealNews",
+    "currency": "USD",
+    "keyword": "nike"
+  },
+  {
+    "title": "adidas Women's Cloudfoam Slip-On Shoes for $30 + free shipping",
+    "price": "$30",
+    "link": "https://www.dealnews.com/adidas-Womens-Cloudfoam-Slip-On-Shoes-for-30-free-shipping/22556620.html?iref=rss-c280",
+    "date": "2027-01-01 11:40",
+    "source": "DealNews",
+    "currency": "USD",
     "keyword": "adidas"
   },
   {
-    "title": "Adidas Adistar Control 5 Men's Trainers, Black – £38 (was £89.99) @ Foot Locker",
-    "price": "£38",
-    "link": "https://www.hotukdeals.com/deals/adidas-adistar-control-5-mens-trainers-black-ps38-was-ps8999-at-foot-locker-5079029?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=adidas-adistar-control-5-mens-trainers-black-ps38-was-ps8999-at-foot-locker-5079029",
-    "date": "2027-01-01 01:41",
-    "source": "HotUKDeals",
-    "currency": "GBP",
+    "title": "adidas Men's Shoes Style Refresh Deals for From $14, sneakers from $26 + free shipping",
+    "price": "$14,",
+    "link": "https://www.dealnews.com/adidas-Mens-Shoes-Style-Refresh-Deals-for-From-14-sneakers-from-26-free-shipping/22556600.html?iref=rss-c280",
+    "date": "2027-01-01 11:22",
+    "source": "DealNews",
+    "currency": "USD",
     "keyword": "adidas"
   },
   {
@@ -135,33 +144,6 @@ window.DEALS = [
     "keyword": "sneakers"
   },
   {
-    "title": "Nike Men's Air VaporMax Plus Shoes for $120 + free shipping",
-    "price": "$120",
-    "link": "https://www.dealnews.com/Nike-Mens-Air-Vapor-Max-Plus-Shoes-for-120-free-shipping/22553832.html?iref=rss-c280",
-    "date": "2026-12-31 14:04",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's Ava X Shoes for $51 + free shipping",
-    "price": "$51",
-    "link": "https://www.dealnews.com/Nike-Mens-Ava-X-Shoes-for-51-free-shipping/22553830.html?iref=rss-c280",
-    "date": "2026-12-31 14:02",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Reebok Men's Floatzig 2 Running Shoes for $49 + free shipping",
-    "price": "$49",
-    "link": "https://www.dealnews.com/Reebok-Mens-Floatzig-2-Running-Shoes-for-49-free-shipping/22553780.html?iref=rss-c280",
-    "date": "2026-12-31 13:29",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "reebok"
-  },
-  {
     "title": "lululemon Men's Winter Shoe Sale for From $29, sneakers from $69 + free shipping",
     "price": "$29,",
     "link": "https://www.dealnews.com/lululemon-Mens-Winter-Shoe-Sale-for-From-29-sneakers-from-69-free-shipping/22553704.html?iref=rss-c280",
@@ -171,31 +153,13 @@ window.DEALS = [
     "keyword": "sneakers"
   },
   {
-    "title": "Dick's Sporting Goods Running & Training Shoes Sale: Up to 45% off + free shipping w/ $49",
-    "price": "$49",
-    "link": "https://www.dealnews.com/Dicks-Sporting-Goods-Running-Training-Shoes-Sale-Up-to-45-off-free-shipping-w-49/22553685.html?iref=rss-c280",
-    "date": "2026-12-31 11:54",
-    "source": "DealNews",
+    "title": "adidas women TERREX EASTRAIL 3 W Shoes",
+    "price": "",
+    "link": "https://slickdeals.net/f/20597799-adidas-women-terrex-eastrail-3-w-shoes?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "date": "2026-12-28 07:26",
+    "source": "Slickdeals",
     "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Nike Men's V5 Runner Shoes for $43 + free shipping",
-    "price": "$43",
-    "link": "https://www.dealnews.com/Nike-Mens-V5-Runner-Shoes-for-43-free-shipping/22553625.html?iref=rss-c280",
-    "date": "2026-12-31 10:50",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "nike"
-  },
-  {
-    "title": "Madden NYC Men's M-Macc Moc Toe Fashion Sneakers for $14 + free shipping w/ $35",
-    "price": "$14",
-    "link": "https://www.dealnews.com/Madden-NYC-Mens-M-Macc-Moc-Toe-Fashion-Sneakers-for-14-free-shipping-w-35/22553502.html?iref=rss-c280",
-    "date": "2026-12-31 08:51",
-    "source": "DealNews",
-    "currency": "USD",
-    "keyword": "sneakers"
+    "keyword": "adidas"
   },
   {
     "title": "Nike & Jordan Sneaker Deals at eBay Live for $1 starts + shipping varies",
